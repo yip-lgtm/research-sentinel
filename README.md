@@ -27,7 +27,7 @@
   - 不合格 / Fail：只記錄，不升級
   - 剩餘壽命無上限 / Remaining lifespan has no upper limit
   - 壽命歸零暫停輸出 / Pause output when lifespan reaches zero
-- **目前紀錄 / Current record**（2026-12-09 17:39 HKT）：等級 19，剩餘壽命 170 小時（無上限），累計報告 73，滿分 1，不合格 3
+- **目前紀錄 / Current record**（2026-12-10 05:33 HKT）：等級 19，剩餘壽命 169 小時（無上限），累計報告 74，滿分 1，不合格 3
 
 ## 目錄結構
 

@@ -958,7 +958,21 @@
         "reports/2026-12-09-fig1-mechanism.svg",
         "reports/2026-12-09-fig2-gr-vs-lto.svg"
       ]
+    },
+    "2026-12-10": {
+      "source": "reports/2026-12-10.md",
+      "bytes": 86485,
+      "cjk": 9910,
+      "sources": 7,
+      "gate_pass": true,
+      "fails": [],
+      "warnings": [],
+      "delivered_utc": "2026-12-09T21:33:00Z",
+      "diagrams": [
+        "reports/2026-12-10-fig1-routes.svg",
+        "reports/2026-12-10-fig2-cost-carbon.svg"
+      ]
     }
   },
-  "updated_utc": "2026-12-09T09:19:19Z"
+  "updated_utc": "2026-12-09T21:33:00Z"
 }

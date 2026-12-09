@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 19,
-  "lifespan_hours": 170,
+  "lifespan_hours": 169,
   "lifespan_hours_max": null,
-  "reports_total": 73,
+  "reports_total": 74,
   "reports_qualified": 17,
   "reports_full_score": 1,
   "reports_rejected": 3,
@@ -582,9 +582,19 @@
       "pass": 0,
       "fail": 0,
       "notes": "由 sync_state.py 由 2026-11-08-21 報告自動登記：3 條來源、1000 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+    },
+    "microwave-carbon-plasma-liquid-phase-cement": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.6,
+      "verdict": "pending",
+      "pass": 0,
+      "full": 0,
+      "fail": 0,
+      "notes": "2026-12-10 每日報告：Zheng et al. Nature 2026 微波碳等離子體液相熟料。約 20 秒、局部最高約 2,400 °C；回收水化水泥漿可再製成熟料；能耗約 2.5 GJ/t；基準成本約 $78/t（$0.07/kWh）對傳統約 $50/t；美國平均電網約基準 40%，再生電力約 86 kg/t。缺口：克級實驗、含砂拆除混凝土未獨立驗證、耐久性數據缺失。待用戶評分。"
     }
   },
-  "last_report_utc": "2026-12-09T08:55:00Z",
+  "last_report_utc": "2026-12-09T21:33:00Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -799,9 +809,24 @@
       "topic": "military-training-dust",
       "level": 17,
       "hours": 99
+    },
+    {
+      "utc": "2026-12-09T21:33:00Z",
+      "delivered_at_hkt": "2026-12-10T05:33:00+08:00",
+      "cmd": "deliver",
+      "report": "2026-12-10",
+      "topic": "microwave-carbon-plasma-liquid-phase-cement",
+      "title": "二十秒把水泥「熔」出來：微波碳等離子體液相熟料，能否同時解決燃料排放與石灰石排放？",
+      "domain": "civil",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 19,
+      "lifespan_hours_after": 169,
+      "reports_total_after": 74,
+      "note": "每日新報告（非重寫）：約 9,910 中文字，附圖解 2 幅。成功交付扣 1 小時剩餘壽命；待用戶評分。"
     }
   ],
-  "reports_pending": 12,
+  "reports_pending": 13,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -1183,7 +1208,7 @@
   ],
   "phase_changed_utc": "2026-10-22T19:52:00Z",
   "reports_form_fail_rewritten": 3,
-  "updated_utc": "2026-12-09T09:39:00Z",
+  "updated_utc": "2026-12-09T21:33:00Z",
   "operating_rules": {
     "bytes_budget": {
       "limit_bytes": 250000,
@@ -1257,8 +1282,8 @@
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
   "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
-  "last_report": "2026-12-09",
-  "last_report_topic": "富錳鋰正極並非氧反應轉錳反應：全電池千次循環未見體相錳還原",
-  "last_rewrite_of": "2026-12-09-16",
-  "updated_hkt": "2026-12-09T17:25:00+08:00"
+  "last_report": "2026-12-10",
+  "last_report_topic": "二十秒把水泥「熔」出來：微波碳等離子體液相熟料，能否同時解決燃料排放與石灰石排放？",
+  "updated_hkt": "2026-12-10T05:33:00+08:00",
+  "last_rewrite_of": "2026-12-09-16"
 }

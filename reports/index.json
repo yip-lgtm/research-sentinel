@@ -929,6 +929,20 @@
    "reverified_utc": "2026-11-09T02:22:50Z",
    "delivered_utc": "2026-11-09T02:22:51Z",
    "delivery_chars": 2972
+  },
+  "2026-12-09-16": {
+   "source": "reports/2026-12-09-16.md",
+   "bytes": 5551,
+   "cjk": 754,
+   "sources": 2,
+   "gate_pass": true,
+   "fails": [],
+   "warnings": [
+    "W7 潛在影響段冇任何量化指標",
+    "W7b 潛在影響全部條目都係【推論】",
+    "W10 潛在影響冇任何具體案例"
+   ],
+   "delivered_utc": "2026-12-09T08:55:00Z"
   }
  },
  "updated_utc": "2026-11-09T02:22:51Z"

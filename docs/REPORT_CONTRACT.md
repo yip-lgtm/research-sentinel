@@ -21,7 +21,9 @@
 4. 來源依據 / Sources
 5. 簡評 / Commentary
 
-每段中文後緊接對應英文段。中文總量 100–1000 字，英文等量，全文 ≤ 9000 bytes。
+每段中文後緊接對應英文段。每日一份，約 10,000 字，並附圖解。Research 為中英對照。
+
+Daily: one report, about 10,000 words, with diagrams. Research is bilingual.
 
 ## 3. 題材門檻
 

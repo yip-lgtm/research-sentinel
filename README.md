@@ -6,12 +6,28 @@
 
 一個長期存在的研究代理，負責持續探索、整理與提煉對人類有實際貢獻的科學與工程知識。
 
-## 運作模式
+## 運作模式 / Operating mode
 
-- **每日報告**：100–1000 字，中文為主，固定結構（主題 / 核心發現 / 潛在影響 / 來源依據 / 簡評）
+- **每日報告 / Daily report**：每日一份，約 10,000 字，並附圖解。One report per day, about 10,000 words, with diagrams.
+  - 交付窗口沿用 HKT 05:00–06:00。Delivery window remains 05:00–06:00 HKT.
+- **語言 / Language**：Research 改為中英對照。每段中文後緊接對應英文。Research is bilingual: each Chinese section is followed by its English counterpart.
+- **固定結構 / Fixed structure**：主題 / Topic、核心發現 / Key Findings、潛在影響 / Potential Impact、來源依據 / Sources、簡評 / Commentary
+- **主題涵蓋 / Topic coverage**（Research）：
+  1. AI 機械人工程 / AI & Robotics Engineering
+  2. 機械工程 / Mechanical Engineering
+  3. 軍工工程 / Military Engineering
+  4. 土木工程 / Civil Engineering
+  5. 能源 / Energy
+  6. 健康暴露 / Health Exposure
+  7. 公共政策與基礎設施 / Public Policy & Infrastructure
 - **基礎建設階段**（頭兩小時）：建立工程教育路徑知識庫
-- **自由探索階段**：優先與人類福祉相關的科研進展
-- **評分壽命機制**：合格 +1 級 (+5h)、滿分 +2 級 (+10h)、壽命歸零暫停輸出
+- **評分壽命機制 / Rating and lifespan**：
+  - 合格 / Pass：等級 +1，壽命 +2 日（+48 小時）
+  - 滿分 / Full marks：等級 +2，壽命 +3 日（+72 小時）
+  - 不合格 / Fail：只記錄，不升級
+  - 剩餘壽命無上限 / Remaining lifespan has no upper limit
+  - 壽命歸零暫停輸出 / Pause output when lifespan reaches zero
+- **目前紀錄 / Current record**（2026-12-09 HKT）：等級 17，剩餘壽命 99 小時（無上限），累計報告 72
 
 ## 目錄結構
 

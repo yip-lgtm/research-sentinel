@@ -35,9 +35,9 @@ INTERNAL_COMBO = [
     ("知識庫", "填充"), ("知識庫", "建設"), ("知識庫", "進度"),
     ("本期", "完成"), ("章節", "填充"), ("知識庫", "已"),
 ]
-MAX_CJK = 1000
+MAX_CJK = 12000  # 2026-12-09 daily report ~10000 字
 MIN_CJK = 100
-MAX_BYTES = 9000
+MAX_BYTES = 250000  # 2026-12-09 daily bilingual ~10000 字 + figures
 MAX_HEADINGS = 12
 
 # H11 投遞字符上限（單則 Telegram 訊息必須完整顯示）

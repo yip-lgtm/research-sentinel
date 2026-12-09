@@ -76,6 +76,8 @@ hr{border:0;height:1px;background:#1c1c1c;margin:26px 0}
 .nav a{color:#888;text-decoration:none;padding:6px}
 .nav a.on{color:#fff}
 @media(max-width:480px){.chips{grid-template-columns:1fr}h1{font-size:27px}}
+img.report-fig{display:block;max-width:100%;height:auto;margin:14px auto;border:1px solid #222;border-radius:12px;background:#0a0a0a}
+p.figcap{font-size:12.5px;color:#8a8a8a;line-height:1.55;margin:6px 0 16px}
 """
 
 
@@ -151,6 +153,15 @@ def md_to_html(md: str) -> str:
             for r_ in rows:
                 out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r_) + "</tr>")
             out.append("</tbody></table>")
+            continue
+
+        # markdown image: ![alt](relative-or-url)
+        m_img = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)\s*$', stripped)
+        if m_img:
+            close_list()
+            alt, src_url = m_img.group(1), m_img.group(2)
+            out.append('<p><img class="report-fig" src="%s" alt="%s" loading="lazy"></p>' % (esc_url(src_url), esc(alt)))
+            i += 1
             continue
 
         # headings
@@ -597,6 +608,27 @@ def main() -> int:
         p = OUT / "reports" / f"{r['stamp']}.html"
         if write_if_changed(p, build_report_page(r)):
             changed.append(str(p))
+        # copy report assets (svg/png/jpg/webp) referenced beside markdown
+        import shutil
+        md_path = REPORTS / f"{r['stamp']}.md"
+        if md_path.exists():
+            md_txt = md_path.read_text(encoding='utf-8', errors='ignore')
+            for m in re.finditer(r'!\[[^\]]*\]\(([^)]+)\)', md_txt):
+                rel = m.group(1).strip()
+                if rel.startswith('http://') or rel.startswith('https://') or rel.startswith('/'):
+                    continue
+                src_asset = (REPORTS / rel).resolve()
+                try:
+                    src_asset.relative_to(REPORTS.resolve())
+                except ValueError:
+                    continue
+                if src_asset.is_file():
+                    dest = OUT / "reports" / src_asset.name
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    if (not dest.exists()) or dest.read_bytes() != src_asset.read_bytes():
+                        shutil.copy2(src_asset, dest)
+                        changed.append(str(dest))
+
 
     # 知識庫
     p = OUT / "knowledge" / "index.html"

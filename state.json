@@ -7,7 +7,7 @@
   "reports_total": 73,
   "reports_qualified": 16,
   "reports_full_score": 0,
-  "reports_rejected": 2,
+  "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
   "scoring": {
@@ -801,7 +801,7 @@
       "hours": 99
     }
   ],
-  "reports_pending": 13,
+  "reports_pending": 12,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -1092,6 +1092,21 @@
       ],
       "critique": [],
       "action": "保護層平方律、門檻 0.17%–2.5% 跨度 15 倍、CMA 較安全、Minnesota BMP 降鹽 30%–70%。"
+    },
+    {
+      "utc": "2026-12-09T09:08:00Z",
+      "rated_at_hkt": "2026-12-09T17:08:00+08:00",
+      "report": "2026-12-09-16",
+      "topic": "LMR full-cell oxygen redox",
+      "verdict": "fail",
+      "rating_zh": "不合格",
+      "critique": [
+        "篇幅遠低於約 10,000 字",
+        "沒有圖解"
+      ],
+      "action": "按每日格式重寫：約 10,000 字，並附圖解；Research 中英對照。不合格只記錄，不升級，不扣壽命。",
+      "level_after": 17,
+      "lifespan_hours_after": 98
     }
   ],
   "cross_topic_lessons": [
@@ -1227,5 +1242,9 @@
   "last_manual_fill_utc": "2026-11-08T11:05:00Z",
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
-  "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。"
+  "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
+  "last_report": "2026-12-09",
+  "last_report_topic": "富錳鋰正極並非氧反應轉錳反應：全電池千次循環未見體相錳還原",
+  "last_rewrite_of": "2026-12-09-16",
+  "updated_hkt": "2026-12-09T17:25:00+08:00"
 }

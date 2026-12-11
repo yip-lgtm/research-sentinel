@@ -14,7 +14,7 @@ from pathlib import Path
 REPO = Path(os.environ.get("SENTINEL_REPO", Path(__file__).resolve().parent))
 STATE = str(REPO / "state.json")
 TOPICS = str(REPO / "knowledge" / "topics.json")
-MAX_LEVEL = 20
+MAX_LEVEL = None  # 等級無上限（Evan 2026-12-11 設定）
 MAX_HOURS = 240
 
 def load(p):
@@ -65,7 +65,7 @@ def main():
     else:
         print("unknown cmd"); sys.exit(1)
 
-    st["level"] = min(MAX_LEVEL, st["level"] + delta_lv)
+    st["level"] = st["level"] + delta_lv if MAX_LEVEL is None else min(MAX_LEVEL, st["level"] + delta_lv)
     st["lifespan_hours"] = max(0, st["lifespan_hours"] + delta_h)
     if st.get("lifespan_hours_max") is not None:
         st["lifespan_hours_max"] = max(st["lifespan_hours_max"], st["lifespan_hours"])
@@ -74,7 +74,7 @@ def main():
     tp = st.setdefault("topic_performance", {})
     t = tp.setdefault(topic, {"pass": 0, "full": 0, "fail": 0, "level": 1})
     t[cmd if cmd != "full" else "full"] = t.get(cmd if cmd != "full" else "full", 0) + 1
-    t["level"] = min(MAX_LEVEL, t.get("level", 1) + delta_lv)
+    t["level"] = t.get("level", 1) + delta_lv if MAX_LEVEL is None else min(MAX_LEVEL, t.get("level", 1) + delta_lv)
 
     st["history"].append({"utc": now(), "cmd": cmd, "topic": topic,
                           "level": st["level"], "hours": st["lifespan_hours"]})

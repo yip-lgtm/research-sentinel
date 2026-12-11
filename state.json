@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 21,
-  "lifespan_hours": 228,
+  "lifespan_hours": 223,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 19,
@@ -547,14 +547,14 @@
       "full": 0,
       "fail": 0,
       "level": 1,
-      "notes": "2026-11-03 21:00 報告（飲用水消毒副產物：8,000 例膀胱癌歸因數字的量化鏈）已投遞，用戶未評分。優點：劑量→風險兩段鏈清楚（合併斜率 0.00427 → SYR3 實測分布 → 74% 集中於大型地表水廠）；機制解釋溴碘比改變產物毒性組成；敏感度用斜率下限與 EPA 自家 PAF 17.1%→11.5% 兩把尺；替代假設有 Stage 2 成本分層（$0.62 / $5.53 / $43.05 / P90 $173.53）與氯胺 NDMA 置換；案例為 1993 密爾沃基 40.3 萬人腹瀉、9,620 萬美元。口徑陷阱主動標註 AML 端只靠單一研究且暴露代理係環境空氣。缺口：全美 THM4/HAA5 分位數、20,000 例 AML 數字、UV 反事實、換氯胺總成本、full-scale THM 降幅未取得。"
+      "notes": "2026-12-11 重做完整版：9023 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "ai-model-collapse-synthetic-data": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.6,
       "verdict": "pending",
-      "notes": "2026-11-06 21:00 報告：模型崩壞／合成資料回灌。6 條一手來源（Nature 630 + 5 篇 arXiv），全部數字逐條核對原文；含【機制】【量化】【敏感度】及兩個具體案例。待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9002 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "energy-electrolyser-hardware-deflation": {
       "reports": 1,
@@ -565,7 +565,7 @@
       "full": 0,
       "fail": 0,
       "level": 1,
-      "notes": "2026-11-07 21:00 報告（綠氫電解槽硬件通縮：報價跌 60% 為何未變平氫）人工補做，因 cron 撞 Token Plan 429。優點：把硬件通縮與 LCOH 脫鉤做成可計算命題（電費佔 LCOH 50–70%、$10/MWh → $0.52/kg），敏感度用同一電制口徑自算 20% 效率紅利與極限值；口徑陷阱明確（IEA 58 vs WB 61 GW/yr、堆疊 $/kW vs 已裝機 CAPEX $/kW 差 10 倍、DC/AC 與 HHV/LHV）。缺口：庫車產量無公開稽核數據、中國項目實測電價與容量因子未公開、容量因子→每公斤 CAPEX 傳導未量化。"
+      "notes": "2026-12-11 重做完整版：9085 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "nuclear-restart-interconnection-bottleneck": {
       "reports": 1,
@@ -583,7 +583,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-11-08-21 報告自動登記：3 條來源、1000 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "microwave-carbon-plasma-liquid-phase-cement": {
       "reports": 1,
@@ -593,7 +593,7 @@
       "pass": 0,
       "full": 0,
       "fail": 0,
-      "notes": "2026-12-10 每日報告：Zheng et al. Nature 2026 微波碳等離子體液相熟料。約 20 秒、局部最高約 2,400 °C；回收水化水泥漿可再製成熟料；能耗約 2.5 GJ/t；基準成本約 $78/t（$0.07/kWh）對傳統約 $50/t；美國平均電網約基準 40%，再生電力約 86 kg/t。缺口：克級實驗、含砂拆除混凝土未獨立驗證、耐久性數據缺失。待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9036 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "enhanced-geothermal-drilling-cost-lcoe": {
       "reports": 1,
@@ -605,7 +605,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T08:24:28Z",
+  "last_report_utc": "2026-12-11T08:27:47Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1265,6 +1265,61 @@
       "lifespan_debit_hours": 1,
       "level_after": 21,
       "lifespan_hours_after": 228,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:27:47Z",
+      "cmd": "redo",
+      "report": "2026-11-03-21",
+      "topic": "drinking-water-dbp-bladder-cancer-attributable",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 227,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:27:47Z",
+      "cmd": "redo",
+      "report": "2026-11-06-21",
+      "topic": "ai-model-collapse-synthetic-data",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 226,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:27:47Z",
+      "cmd": "redo",
+      "report": "2026-11-07-21",
+      "topic": "energy-electrolyser-hardware-deflation",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 225,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:27:47Z",
+      "cmd": "redo",
+      "report": "2026-11-08-21",
+      "topic": "california-wildfire-liability-funding-gap",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 224,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:27:47Z",
+      "cmd": "redo",
+      "report": "2026-12-10",
+      "topic": "microwave-carbon-plasma-liquid-phase-cement",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 223,
       "note": "41份redo"
     }
   ],

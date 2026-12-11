@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 20,
-  "lifespan_hours": 204,
+  "level": 21,
+  "lifespan_hours": 252,
   "lifespan_hours_max": null,
   "reports_total": 75,
-  "reports_qualified": 18,
+  "reports_qualified": 19,
   "reports_full_score": 1,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -68,8 +68,10 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
-      "notes": "2026-12-11 重做完整版（原 stamp 2026-10-22-19）：約 9,000 中文字、15 條來源、2 幅 SVG 圖解，品質閘 PASS。深入重研 LC3 配方/碳鋁酸鹽機制/強度養護敏感度/EN 197-5 與 IS 18189 規範/迦納法國實廠，verdict 維持 pending 等 Evan 評分（合格／滿分／不合格）。"
+      "verdict": "pass",
+      "notes": "2026-12-11 重做完整版（原 stamp 2026-10-22-19）：約 9,000 中文字、15 條來源、2 幅 SVG 圖解，品質閘 PASS。深入重研 LC3 配方/碳鋁酸鹽機制/強度養護敏感度/EN 197-5 與 IS 18189 規範/迦納法國實廠，verdict 維持 pending 等 Evan 評分（合格／滿分／不合格）。",
+      "pass": 1,
+      "level": 2
     },
     "amr-burden-age-divergence": {
       "reports": 1,
@@ -991,9 +993,18 @@
       "level_after": 20,
       "lifespan_hours_after": 204,
       "note": "41份redo批次2"
+    },
+    {
+      "utc": "2026-12-11T07:58:43Z",
+      "cmd": "pass",
+      "report": "2026-10-22-19",
+      "topic": "low-carbon-cement-lc3",
+      "level": 21,
+      "hours": 252,
+      "note": "用戶評重做版合格"
     }
   ],
-  "reports_pending": 41,
+  "reports_pending": 40,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -1318,6 +1329,12 @@
       "utc": "2026-12-11T07:36:58Z",
       "report": "2026-12-11",
       "topic": "enhanced-geothermal-drilling-cost-lcoe",
+      "verdict": "pass"
+    },
+    {
+      "utc": "2026-12-11T07:58:43Z",
+      "report": "2026-10-22-19",
+      "topic": "low-carbon-cement-lc3",
       "verdict": "pass"
     }
   ],

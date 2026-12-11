@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 20,
-  "lifespan_hours": 215,
+  "lifespan_hours": 210,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 18,
@@ -79,7 +79,7 @@
       "level": 3,
       "pass": 0,
       "fail": 0,
-      "notes": "2026-10-22 20:07 報告（抗藥性死亡年齡分化）已投遞，用戶未評分。優點：三條【機制】鏈（兒童分母效應／老年雙效應／新藥槓桿弱）＋【敏感度】替代情境區間＋丹麥黃卡國家級實測案例；口徑陷阱段落明確區分 associated vs attributable。"
+      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "malaria-vaccine-mortality-mechanism": {
       "pass": 0,
@@ -255,7 +255,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-23-00 報告自動登記：5 條來源、672 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9090 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "pm25-low-exposure-mortality-burden": {
       "reports": 1,
@@ -264,7 +264,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-23-06 報告自動登記：7 條來源、635 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9036 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "ai-datacentre-grid-power-quality": {
       "reports": 1,
@@ -273,7 +273,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-23-08 報告自動登記：4 條來源、752 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9000 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "am-fatigue-surface-vs-porosity": {
       "reports": 1,
@@ -282,7 +282,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-23-13 報告自動登記：3 條來源、497 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9029 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "metalworking-fluid-mist-oel-gap": {
       "reports": 1,
@@ -603,7 +603,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T07:46:19Z",
+  "last_report_utc": "2026-12-11T07:50:24Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -870,6 +870,61 @@
       "lifespan_hours_after": 215,
       "reports_total_after": 75,
       "note": "重做隊列最舊一份：612 中文字舊版擴寫至約 9,000 中文字 + 2 圖，品質閘 PASS。reports_total 不增加；reports_pending 更正為實際 41（舊計數 13 有誤）；重做隊列剩餘 39 份唔合規格。"
+    },
+    {
+      "utc": "2026-12-11T07:50:24Z",
+      "cmd": "redo",
+      "report": "2026-10-22-20",
+      "topic": "amr-burden-age-divergence",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 214,
+      "note": "41份redo批次1"
+    },
+    {
+      "utc": "2026-12-11T07:50:24Z",
+      "cmd": "redo",
+      "report": "2026-10-23-00",
+      "topic": "nitrogen-nue-loss-reduction",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 213,
+      "note": "41份redo批次1"
+    },
+    {
+      "utc": "2026-12-11T07:50:24Z",
+      "cmd": "redo",
+      "report": "2026-10-23-06",
+      "topic": "pm25-low-exposure-mortality-burden",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 212,
+      "note": "41份redo批次1"
+    },
+    {
+      "utc": "2026-12-11T07:50:24Z",
+      "cmd": "redo",
+      "report": "2026-10-23-08",
+      "topic": "ai-datacentre-grid-power-quality",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 211,
+      "note": "41份redo批次1"
+    },
+    {
+      "utc": "2026-12-11T07:50:24Z",
+      "cmd": "redo",
+      "report": "2026-10-23-13",
+      "topic": "am-fatigue-surface-vs-porosity",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 210,
+      "note": "41份redo批次1"
     }
   ],
   "reports_pending": 41,

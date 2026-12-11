@@ -17,7 +17,7 @@ import time
 from pathlib import Path
 
 HERMES_HOME = Path(os.environ.get("HERMES_HOME", "/root/.hermes"))
-REPO = HERMES_HOME / "sentinel"
+REPO = Path(os.environ.get("SENTINEL_REPO", Path(__file__).resolve().parent))
 JOBS = HERMES_HOME / "cron" / "jobs.json"
 STATE = REPO / "state.json"
 LOG = REPO / "logs" / "keepalive.log"

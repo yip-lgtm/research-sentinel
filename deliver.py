@@ -34,7 +34,7 @@ import time
 from pathlib import Path
 
 HERMES_HOME = Path(os.environ.get("HERMES_HOME", "/root/.hermes"))
-REPO = HERMES_HOME / "sentinel"
+REPO = Path(os.environ.get("SENTINEL_REPO", Path(__file__).resolve().parent))
 REPORTS = REPO / "reports"
 INDEX = REPORTS / "index.json"
 GATE = REPO / "quality_gate.py"

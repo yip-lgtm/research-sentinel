@@ -9,9 +9,11 @@
   python3 score.py topic <名>      # 顯示某主題表現
 """
 import json, sys, os, datetime
+from pathlib import Path
 
-STATE = "/root/.hermes/sentinel/state.json"
-TOPICS = "/root/.hermes/sentinel/knowledge/topics.json"
+REPO = Path(os.environ.get("SENTINEL_REPO", Path(__file__).resolve().parent))
+STATE = str(REPO / "state.json")
+TOPICS = str(REPO / "knowledge" / "topics.json")
 MAX_LEVEL = 20
 MAX_HOURS = 240
 
@@ -65,7 +67,8 @@ def main():
 
     st["level"] = min(MAX_LEVEL, st["level"] + delta_lv)
     st["lifespan_hours"] = max(0, st["lifespan_hours"] + delta_h)
-    st["lifespan_hours_max"] = max(st["lifespan_hours_max"], st["lifespan_hours"])
+    if st.get("lifespan_hours_max") is not None:
+        st["lifespan_hours_max"] = max(st["lifespan_hours_max"], st["lifespan_hours"])
     st["last_report_utc"] = now()
 
     tp = st.setdefault("topic_performance", {})

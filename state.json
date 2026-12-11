@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 21,
-  "lifespan_hours": 223,
+  "level": 61,
+  "lifespan_hours": 2143,
   "lifespan_hours_max": null,
   "reports_total": 75,
-  "reports_qualified": 19,
+  "reports_qualified": 59,
   "reports_full_score": 1,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -77,11 +77,12 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.45,
-      "verdict": "pending",
+      "verdict": "pass",
       "level": 3,
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "malaria-vaccine-mortality-mechanism": {
       "pass": 0,
@@ -213,11 +214,12 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
       "level": 0,
-      "notes": "2026-12-11 重做完整版：9059 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9059 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "military-training-dust": {
       "pass": 1,
@@ -254,346 +256,384 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.45,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9090 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9090 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "pm25-low-exposure-mortality-burden": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.45,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9036 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9036 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ai-datacentre-grid-power-quality": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.45,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9000 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9000 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "am-fatigue-surface-vs-porosity": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.4,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9029 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9029 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "metalworking-fluid-mist-oel-gap": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9041 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9041 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "antivehicle-mine-farmland-safety": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9005 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9005 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ob-od-perchlorate-drinking-water": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9224 中文字、17 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9224 中文字、17 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "gnss-spoofing-civil-aviation": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9078 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9078 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ai-training-energy-carbon-estimates": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9031 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9031 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ai-code-sa-scanner-divergence": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9100 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9100 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "sepsis-ai-model-outcome-benefit": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9041 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9041 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ev-tyre-wear-non-exhaust-pm": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9077 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9077 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "industrial-robot-nonroutine-injury": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9022 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9022 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "saf-fuel-specification-limit": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9008 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9008 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "perchlorate-national-mcl-conflict": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9004 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9004 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "demining-funding-output-concentration": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9033 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9033 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "nij-44mm-backface-deformation": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9016 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9016 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "tungsten-vs-uranium-armor-penetration": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9045 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9045 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ammonium-perchlorate-mcl-thyroid": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9012 中文字、13 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9012 中文字、13 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "burn-pit-compliance-gap": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9110 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9110 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "military-pfas-foam-phaseout-gap": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9016 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9016 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "antivehicle-mine-survivability": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9012 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9012 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "push-pull-g-force-indisposition": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9114 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9114 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "low-intensity-blast-cumulative-dose": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9009 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9009 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "underbody-blast-foot-injury": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9010 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9010 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "arctic-permafrost-military-foundations": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9026 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9026 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "deep-submergence-hull-certification": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9050 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9050 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "naval-hull-fouling-fuel-cost": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9050 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9050 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "perchlorate-military-groundwater-detachment": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9083 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9083 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "perchlorate-groundwater-remediation": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9026 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9026 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "undersea-munitions-bivalve-bioaccumulation": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9041 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9041 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "erw-clearance-engineering": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "drinking-water-dbp-bladder-cancer-attributable": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "full": 0,
       "fail": 0,
       "level": 1,
-      "notes": "2026-12-11 重做完整版：9023 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9023 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "ai-model-collapse-synthetic-data": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.6,
-      "verdict": "pending",
-      "notes": "2026-12-11 重做完整版：9002 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "verdict": "pass",
+      "notes": "2026-12-11 重做完整版：9002 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "energy-electrolyser-hardware-deflation": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.6,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "full": 0,
       "fail": 0,
       "level": 1,
-      "notes": "2026-12-11 重做完整版：9085 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9085 中文字、6 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "nuclear-restart-interconnection-bottleneck": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.55,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "california-wildfire-liability-funding-gap": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.6,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9055 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "microwave-carbon-plasma-liquid-phase-cement": {
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.6,
-      "verdict": "pending",
+      "verdict": "pass",
       "pass": 0,
       "full": 0,
       "fail": 0,
-      "notes": "2026-12-11 重做完整版：9036 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
+      "notes": "2026-12-11 重做完整版：9036 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。",
+      "user_feedback": "合格（2026-12-11 用戶評「2–41 全部合格」）"
     },
     "enhanced-geothermal-drilling-cost-lcoe": {
       "reports": 1,
@@ -1321,9 +1361,369 @@
       "level_after": 21,
       "lifespan_hours_after": 223,
       "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "amr-burden-age-divergence",
+      "verdict": "pass",
+      "level_after": 22,
+      "lifespan_hours_after": 271,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ai-dev-productivity-rct-divergence",
+      "verdict": "pass",
+      "level_after": 23,
+      "lifespan_hours_after": 319,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "nitrogen-nue-loss-reduction",
+      "verdict": "pass",
+      "level_after": 24,
+      "lifespan_hours_after": 367,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "pm25-low-exposure-mortality-burden",
+      "verdict": "pass",
+      "level_after": 25,
+      "lifespan_hours_after": 415,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ai-datacentre-grid-power-quality",
+      "verdict": "pass",
+      "level_after": 26,
+      "lifespan_hours_after": 463,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "am-fatigue-surface-vs-porosity",
+      "verdict": "pass",
+      "level_after": 27,
+      "lifespan_hours_after": 511,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "metalworking-fluid-mist-oel-gap",
+      "verdict": "pass",
+      "level_after": 28,
+      "lifespan_hours_after": 559,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "antivehicle-mine-farmland-safety",
+      "verdict": "pass",
+      "level_after": 29,
+      "lifespan_hours_after": 607,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ob-od-perchlorate-drinking-water",
+      "verdict": "pass",
+      "level_after": 30,
+      "lifespan_hours_after": 655,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "gnss-spoofing-civil-aviation",
+      "verdict": "pass",
+      "level_after": 31,
+      "lifespan_hours_after": 703,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ai-training-energy-carbon-estimates",
+      "verdict": "pass",
+      "level_after": 32,
+      "lifespan_hours_after": 751,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ai-code-sa-scanner-divergence",
+      "verdict": "pass",
+      "level_after": 33,
+      "lifespan_hours_after": 799,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "sepsis-ai-model-outcome-benefit",
+      "verdict": "pass",
+      "level_after": 34,
+      "lifespan_hours_after": 847,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ev-tyre-wear-non-exhaust-pm",
+      "verdict": "pass",
+      "level_after": 35,
+      "lifespan_hours_after": 895,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "industrial-robot-nonroutine-injury",
+      "verdict": "pass",
+      "level_after": 36,
+      "lifespan_hours_after": 943,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "saf-fuel-specification-limit",
+      "verdict": "pass",
+      "level_after": 37,
+      "lifespan_hours_after": 991,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "perchlorate-national-mcl-conflict",
+      "verdict": "pass",
+      "level_after": 38,
+      "lifespan_hours_after": 1039,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "demining-funding-output-concentration",
+      "verdict": "pass",
+      "level_after": 39,
+      "lifespan_hours_after": 1087,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "nij-44mm-backface-deformation",
+      "verdict": "pass",
+      "level_after": 40,
+      "lifespan_hours_after": 1135,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "tungsten-vs-uranium-armor-penetration",
+      "verdict": "pass",
+      "level_after": 41,
+      "lifespan_hours_after": 1183,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ammonium-perchlorate-mcl-thyroid",
+      "verdict": "pass",
+      "level_after": 42,
+      "lifespan_hours_after": 1231,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "burn-pit-compliance-gap",
+      "verdict": "pass",
+      "level_after": 43,
+      "lifespan_hours_after": 1279,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "military-pfas-foam-phaseout-gap",
+      "verdict": "pass",
+      "level_after": 44,
+      "lifespan_hours_after": 1327,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "antivehicle-mine-survivability",
+      "verdict": "pass",
+      "level_after": 45,
+      "lifespan_hours_after": 1375,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "push-pull-g-force-indisposition",
+      "verdict": "pass",
+      "level_after": 46,
+      "lifespan_hours_after": 1423,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "low-intensity-blast-cumulative-dose",
+      "verdict": "pass",
+      "level_after": 47,
+      "lifespan_hours_after": 1471,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "underbody-blast-foot-injury",
+      "verdict": "pass",
+      "level_after": 48,
+      "lifespan_hours_after": 1519,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "arctic-permafrost-military-foundations",
+      "verdict": "pass",
+      "level_after": 49,
+      "lifespan_hours_after": 1567,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "deep-submergence-hull-certification",
+      "verdict": "pass",
+      "level_after": 50,
+      "lifespan_hours_after": 1615,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "naval-hull-fouling-fuel-cost",
+      "verdict": "pass",
+      "level_after": 51,
+      "lifespan_hours_after": 1663,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "perchlorate-military-groundwater-detachment",
+      "verdict": "pass",
+      "level_after": 52,
+      "lifespan_hours_after": 1711,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "perchlorate-groundwater-remediation",
+      "verdict": "pass",
+      "level_after": 53,
+      "lifespan_hours_after": 1759,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "undersea-munitions-bivalve-bioaccumulation",
+      "verdict": "pass",
+      "level_after": 54,
+      "lifespan_hours_after": 1807,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "erw-clearance-engineering",
+      "verdict": "pass",
+      "level_after": 55,
+      "lifespan_hours_after": 1855,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "drinking-water-dbp-bladder-cancer-attributable",
+      "verdict": "pass",
+      "level_after": 56,
+      "lifespan_hours_after": 1903,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "ai-model-collapse-synthetic-data",
+      "verdict": "pass",
+      "level_after": 57,
+      "lifespan_hours_after": 1951,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "energy-electrolyser-hardware-deflation",
+      "verdict": "pass",
+      "level_after": 58,
+      "lifespan_hours_after": 1999,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "nuclear-restart-interconnection-bottleneck",
+      "verdict": "pass",
+      "level_after": 59,
+      "lifespan_hours_after": 2047,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "california-wildfire-liability-funding-gap",
+      "verdict": "pass",
+      "level_after": 60,
+      "lifespan_hours_after": 2095,
+      "note": "用戶評分：2–41 全部合格"
+    },
+    {
+      "utc": "2026-12-11T08:31:13Z",
+      "cmd": "score",
+      "topic": "microwave-carbon-plasma-liquid-phase-cement",
+      "verdict": "pass",
+      "level_after": 61,
+      "lifespan_hours_after": 2143,
+      "note": "用戶評分：2–41 全部合格"
     }
   ],
-  "reports_pending": 40,
+  "reports_pending": 0,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

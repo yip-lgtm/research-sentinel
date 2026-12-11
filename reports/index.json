@@ -557,9 +557,9 @@
     },
     "2026-10-25-02": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_02-15-18.md",
-      "bytes": 5597,
-      "cjk": 636,
-      "sources": 2,
+      "bytes": 49365,
+      "cjk": 9012,
+      "sources": 10,
       "gate_pass": true,
       "fails": [],
       "warnings": [
@@ -569,9 +569,9 @@
     },
     "2026-10-25-03": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_03-20-54.md",
-      "bytes": 3356,
-      "cjk": 622,
-      "sources": 5,
+      "bytes": 69382,
+      "cjk": 9114,
+      "sources": 9,
       "gate_pass": true,
       "fails": [],
       "warnings": [],
@@ -597,9 +597,9 @@
     },
     "2026-10-25-07": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_07-57-30.md",
-      "bytes": 8947,
-      "cjk": 846,
-      "sources": 5,
+      "bytes": 69288,
+      "cjk": 9009,
+      "sources": 6,
       "gate_pass": true,
       "fails": [],
       "warnings": [
@@ -609,9 +609,9 @@
     },
     "2026-10-25-08": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_08-20-12.md",
-      "bytes": 5289,
-      "cjk": 512,
-      "sources": 6,
+      "bytes": 66348,
+      "cjk": 9010,
+      "sources": 10,
       "gate_pass": true,
       "fails": [],
       "warnings": [
@@ -623,9 +623,9 @@
     },
     "2026-10-25-10": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_10-15-13.md",
-      "bytes": 6221,
-      "cjk": 638,
-      "sources": 5,
+      "bytes": 64419,
+      "cjk": 9026,
+      "sources": 7,
       "gate_pass": true,
       "fails": [],
       "warnings": [
@@ -652,9 +652,9 @@
     },
     "2026-10-25-14": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-25_14-24-20.md",
-      "bytes": 3381,
-      "cjk": 703,
-      "sources": 2,
+      "bytes": 48363,
+      "cjk": 9050,
+      "sources": 7,
       "gate_pass": true,
       "fails": [],
       "warnings": [],

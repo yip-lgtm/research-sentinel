@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 21,
-  "lifespan_hours": 234,
+  "lifespan_hours": 228,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 19,
@@ -500,7 +500,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-25-15 報告自動登記：3 條來源、998 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9050 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "perchlorate-military-groundwater-detachment": {
       "reports": 1,
@@ -509,7 +509,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-25-17 報告自動登記：8 條來源、851 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9083 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "perchlorate-groundwater-remediation": {
       "reports": 1,
@@ -518,7 +518,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-25-18 報告自動登記：8 條來源、941 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9026 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "undersea-munitions-bivalve-bioaccumulation": {
       "reports": 1,
@@ -527,7 +527,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-25-20 報告自動登記：6 條來源、802 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9041 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "erw-clearance-engineering": {
       "reports": 1,
@@ -536,7 +536,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-26-20 報告自動登記：6 條來源、659 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "drinking-water-dbp-bladder-cancer-attributable": {
       "reports": 1,
@@ -574,7 +574,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-27-17 報告自動登記：8 條來源、890 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9021 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "california-wildfire-liability-funding-gap": {
       "reports": 1,
@@ -605,7 +605,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T08:20:14Z",
+  "last_report_utc": "2026-12-11T08:24:28Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1199,6 +1199,72 @@
       "lifespan_debit_hours": 1,
       "level_after": 21,
       "lifespan_hours_after": 234,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-25-15",
+      "topic": "naval-hull-fouling-fuel-cost",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 233,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-25-17",
+      "topic": "perchlorate-military-groundwater-detachment",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 232,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-25-18",
+      "topic": "perchlorate-groundwater-remediation",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 231,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-25-20",
+      "topic": "undersea-munitions-bivalve-bioaccumulation",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 230,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-26-20",
+      "topic": "erw-clearance-engineering",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 229,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:24:28Z",
+      "cmd": "redo",
+      "report": "2026-10-27-17",
+      "topic": "nuclear-restart-interconnection-bottleneck",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 228,
       "note": "41份redo"
     }
   ],

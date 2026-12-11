@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 19,
-  "lifespan_hours": 169,
+  "lifespan_hours": 168,
   "lifespan_hours_max": null,
-  "reports_total": 74,
+  "reports_total": 75,
   "reports_qualified": 17,
   "reports_full_score": 1,
   "reports_rejected": 3,
@@ -592,9 +592,16 @@
       "full": 0,
       "fail": 0,
       "notes": "2026-12-10 每日報告：Zheng et al. Nature 2026 微波碳等離子體液相熟料。約 20 秒、局部最高約 2,400 °C；回收水化水泥漿可再製成熟料；能耗約 2.5 GJ/t；基準成本約 $78/t（$0.07/kWh）對傳統約 $50/t；美國平均電網約基準 40%，再生電力約 86 kg/t。缺口：克級實驗、含砂拆除混凝土未獨立驗證、耐久性數據缺失。待用戶評分。"
+    },
+    "enhanced-geothermal-drilling-cost-lcoe": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "notes": "2026-12-11 每日報告（能源域）：EGS 水平井鑽井成本與平準化電價。8,892 中文字、5 來源、2 圖解，品質閘 PASS。待用戶評分（合格／滿分／不合格）。"
     }
   },
-  "last_report_utc": "2026-12-09T21:33:00Z",
+  "last_report_utc": "2026-12-11T07:23:04Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -824,9 +831,23 @@
       "lifespan_hours_after": 169,
       "reports_total_after": 74,
       "note": "每日新報告（非重寫）：約 9,910 中文字，附圖解 2 幅。成功交付扣 1 小時剩餘壽命；待用戶評分。"
+    },
+    {
+      "utc": "2026-12-11T07:23:04Z",
+      "cmd": "deliver",
+      "report": "2026-12-11",
+      "topic": "enhanced-geothermal-drilling-cost-lcoe",
+      "title": "鑽井成本跌一半，電價仍未贏天然氣：增強型地熱由每千瓦 7,000 美元降至 3,000 美元的三個槓桿",
+      "domain": "energy",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 19,
+      "lifespan_hours_after": 168,
+      "reports_total_after": 75,
+      "note": "每日新報告：約 8,892 中文字，附圖解 2 幅。成功交付扣 1 小時剩餘壽命；待用戶評分。"
     }
   ],
-  "reports_pending": 13,
+  "reports_pending": 14,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

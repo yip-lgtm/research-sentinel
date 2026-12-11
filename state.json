@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 21,
-  "lifespan_hours": 246,
+  "lifespan_hours": 240,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 19,
@@ -392,7 +392,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-16 報告自動登記：4 條來源、641 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9033 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "nij-44mm-backface-deformation": {
       "reports": 1,
@@ -401,7 +401,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-17 報告自動登記：8 條來源、592 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9016 中文字、11 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "tungsten-vs-uranium-armor-penetration": {
       "reports": 1,
@@ -410,7 +410,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-19 報告自動登記：3 條來源、701 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9045 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "ammonium-perchlorate-mcl-thyroid": {
       "reports": 1,
@@ -419,7 +419,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-20 報告自動登記：11 條來源、838 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9012 中文字、13 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "burn-pit-compliance-gap": {
       "reports": 1,
@@ -428,7 +428,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-21 報告自動登記：7 條來源、564 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9110 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "military-pfas-foam-phaseout-gap": {
       "reports": 1,
@@ -437,7 +437,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-22 報告自動登記：6 條來源、652 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9016 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "antivehicle-mine-survivability": {
       "reports": 1,
@@ -605,7 +605,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T08:00:21Z",
+  "last_report_utc": "2026-12-11T08:04:08Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1068,6 +1068,72 @@
       "level_after": 21,
       "lifespan_hours_after": 246,
       "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-16",
+      "topic": "demining-funding-output-concentration",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 245,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-17",
+      "topic": "nij-44mm-backface-deformation",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 244,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-19",
+      "topic": "tungsten-vs-uranium-armor-penetration",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 243,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-20",
+      "topic": "ammonium-perchlorate-mcl-thyroid",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 242,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-21",
+      "topic": "burn-pit-compliance-gap",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 241,
+      "note": "41份redo"
+    },
+    {
+      "utc": "2026-12-11T08:04:08Z",
+      "cmd": "redo",
+      "report": "2026-10-24-22",
+      "topic": "military-pfas-foam-phaseout-gap",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 240,
+      "note": "41份redo"
     }
   ],
   "reports_pending": 40,

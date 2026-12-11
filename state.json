@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 21,
-  "lifespan_hours": 252,
+  "lifespan_hours": 246,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 19,
@@ -217,7 +217,7 @@
       "pass": 0,
       "fail": 0,
       "level": 0,
-      "notes": "2026-10-24 07:08 報告已投遞，用戶未評分。優點：兩份 RCT 的量度對象差異解釋了表面矛盾、機制鏈（驗證瓶頸 vs 生成速度）、敏感度條目列明兩輪 CI 均含零、具體案例（微軟/埃森哲隨機授權 + 432 團隊 6 週分批）、主動攔截 arXiv ID 錯配（2501.15028 係另一篇論文）。"
+      "notes": "2026-12-11 重做完整版：9059 中文字、7 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "military-training-dust": {
       "pass": 1,
@@ -293,7 +293,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-12 報告自動登記：8 條來源、997 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9041 中文字、12 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "antivehicle-mine-farmland-safety": {
       "reports": 1,
@@ -356,7 +356,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-08 報告自動登記：4 條來源、527 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9077 中文字、8 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "industrial-robot-nonroutine-injury": {
       "reports": 1,
@@ -365,7 +365,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-09 報告自動登記：8 條來源、872 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9022 中文字、10 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "saf-fuel-specification-limit": {
       "reports": 1,
@@ -374,7 +374,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-13 報告自動登記：8 條來源、853 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9008 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "perchlorate-national-mcl-conflict": {
       "reports": 1,
@@ -383,7 +383,7 @@
       "verdict": "pending",
       "pass": 0,
       "fail": 0,
-      "notes": "由 sync_state.py 由 2026-10-24-15 報告自動登記：4 條來源、954 中文字。用戶評分未記錄，故 verdict=pending（唔當作合格）。"
+      "notes": "2026-12-11 重做完整版：9004 中文字、9 來源、2 圖解，品質閘 PASS，待用戶評分。"
     },
     "demining-funding-output-concentration": {
       "reports": 1,
@@ -605,7 +605,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T07:56:03Z",
+  "last_report_utc": "2026-12-11T08:00:21Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1002,6 +1002,72 @@
       "level": 21,
       "hours": 252,
       "note": "用戶評重做版合格"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-07",
+      "topic": "ai-dev-productivity-rct-divergence",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 251,
+      "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-08",
+      "topic": "ev-tyre-wear-non-exhaust-pm",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 250,
+      "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-09",
+      "topic": "industrial-robot-nonroutine-injury",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 249,
+      "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-12",
+      "topic": "metalworking-fluid-mist-oel-gap",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 248,
+      "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-13",
+      "topic": "saf-fuel-specification-limit",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 247,
+      "note": "41份redo批次3"
+    },
+    {
+      "utc": "2026-12-11T08:00:21Z",
+      "cmd": "redo",
+      "report": "2026-10-24-15",
+      "topic": "perchlorate-national-mcl-conflict",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 21,
+      "lifespan_hours_after": 246,
+      "note": "41份redo批次3"
     }
   ],
   "reports_pending": 40,

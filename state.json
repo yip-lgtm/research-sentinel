@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 19,
-  "lifespan_hours": 168,
+  "level": 20,
+  "lifespan_hours": 216,
   "lifespan_hours_max": null,
   "reports_total": 75,
-  "reports_qualified": 17,
+  "reports_qualified": 18,
   "reports_full_score": 1,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -597,8 +597,10 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
-      "notes": "2026-12-11 每日報告（能源域）：EGS 水平井鑽井成本與平準化電價。8,892 中文字、5 來源、2 圖解，品質閘 PASS。待用戶評分（合格／滿分／不合格）。"
+      "verdict": "pass",
+      "notes": "2026-12-11 每日報告（能源域）：EGS 水平井鑽井成本與平準化電價。8,892 中文字、5 來源、2 圖解，品質閘 PASS。待用戶評分（合格／滿分／不合格）。",
+      "pass": 1,
+      "level": 2
     }
   },
   "last_report_utc": "2026-12-11T07:23:04Z",
@@ -845,9 +847,18 @@
       "lifespan_hours_after": 168,
       "reports_total_after": 75,
       "note": "每日新報告：約 8,892 中文字，附圖解 2 幅。成功交付扣 1 小時剩餘壽命；待用戶評分。"
+    },
+    {
+      "utc": "2026-12-11T07:36:58Z",
+      "cmd": "pass",
+      "report": "2026-12-11",
+      "topic": "enhanced-geothermal-drilling-cost-lcoe",
+      "level": 20,
+      "hours": 216,
+      "note": "用戶評「合格」→ 等級 +1、壽命 +48 小時；reports_total 不重複計（交付時已計）。"
     }
   ],
-  "reports_pending": 14,
+  "reports_pending": 13,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -1167,6 +1178,12 @@
       "level_after": 19,
       "lifespan_hours_after": 170,
       "note": "評的是每日重寫 reports/2026-12-09.md。先前小時短文 2026-12-09-16 維持不合格。重寫不加計報告總數。"
+    },
+    {
+      "utc": "2026-12-11T07:36:58Z",
+      "report": "2026-12-11",
+      "topic": "enhanced-geothermal-drilling-cost-lcoe",
+      "verdict": "pass"
     }
   ],
   "cross_topic_lessons": [

@@ -2,7 +2,7 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 20,
-  "lifespan_hours": 216,
+  "lifespan_hours": 215,
   "lifespan_hours_max": null,
   "reports_total": 75,
   "reports_qualified": 18,
@@ -69,7 +69,7 @@
       "coverage_before": 0.0,
       "coverage_after": 0.5,
       "verdict": "pending",
-      "notes": "2026-10-22 19:00 報告（LC3 低碳水泥機制）已投遞，用戶未評分。優點：機制鏈完整、有工業裝置規模與規範核查；潛在影響數字全屬推算、法國與迦納實際熟料替代率未披露。"
+      "notes": "2026-12-11 重做完整版（原 stamp 2026-10-22-19）：約 9,000 中文字、15 條來源、2 幅 SVG 圖解，品質閘 PASS。深入重研 LC3 配方/碳鋁酸鹽機制/強度養護敏感度/EN 197-5 與 IS 18189 規範/迦納法國實廠，verdict 維持 pending 等 Evan 評分（合格／滿分／不合格）。"
     },
     "amr-burden-age-divergence": {
       "reports": 1,
@@ -603,7 +603,7 @@
       "level": 2
     }
   },
-  "last_report_utc": "2026-12-11T07:23:04Z",
+  "last_report_utc": "2026-12-11T07:46:19Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -856,9 +856,23 @@
       "level": 20,
       "hours": 216,
       "note": "用戶評「合格」→ 等級 +1、壽命 +48 小時；reports_total 不重複計（交付時已計）。"
+    },
+    {
+      "utc": "2026-12-11T07:46:19Z",
+      "cmd": "redo",
+      "report": "2026-10-22-19",
+      "topic": "low-carbon-cement-lc3",
+      "title": "半熟料水泥為何仍有同等強度：煅燒黏土與石灰石的協同機制（重做完整版）",
+      "domain": "civil",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 20,
+      "lifespan_hours_after": 215,
+      "reports_total_after": 75,
+      "note": "重做隊列最舊一份：612 中文字舊版擴寫至約 9,000 中文字 + 2 圖，品質閘 PASS。reports_total 不增加；reports_pending 更正為實際 41（舊計數 13 有誤）；重做隊列剩餘 39 份唔合規格。"
     }
   ],
-  "reports_pending": 13,
+  "reports_pending": 41,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

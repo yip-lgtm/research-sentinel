@@ -38,15 +38,20 @@
     },
     "2026-10-22-19": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-22_19-38-55.md",
-      "bytes": 7964,
-      "cjk": 612,
-      "sources": 9,
+      "bytes": 76988,
+      "cjk": 9000,
+      "sources": 15,
       "gate_pass": true,
       "fails": [],
       "warnings": [
         "W11 存檔版 6456 chars 超過投遞上限 3900：投遞時必須用 quality_gate.py --delivery 產生投遞版，否則 gateway 截斷成 3800 chars，用戶只見尾部"
       ],
-      "archived_by": "finalize.py"
+      "archived_by": "finalize.py",
+      "diagrams": [
+        "reports/2026-10-22-19-fig1-mechanism.svg",
+        "reports/2026-10-22-19-fig2-co2-cost.svg"
+      ],
+      "redo_utc": "2026-12-11T07:46:19Z"
     },
     "2026-10-22-20": {
       "source": "/root/.hermes/cron/output/a1d898e84805/2026-10-22_20-20-02.md",
@@ -974,5 +979,5 @@
       ]
     }
   },
-  "updated_utc": "2026-12-09T21:33:00Z"
+  "updated_utc": "2026-12-11T07:46:19Z"
 }

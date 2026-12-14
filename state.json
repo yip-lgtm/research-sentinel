@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 65,
-  "lifespan_hours": 2307,
+  "level": 66,
+  "lifespan_hours": 2355,
   "lifespan_hours_max": null,
   "reports_total": 79,
-  "reports_qualified": 61,
+  "reports_qualified": 62,
   "reports_full_score": 2,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -674,8 +674,10 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
-      "notes": "2026-12-15 每日報告（能源域，quota 指定）：變壓器交貨期 128 週、需求+116%供應+51%缺口30%、GOES 單點、擴產 2027-28。9,070 中文字、6 來源、2 圖解，品質閘 PASS。待自動評分。"
+      "verdict": "pass",
+      "notes": "2026-12-15 每日報告（能源域，quota 指定）：變壓器交貨期 128 週、需求+116%供應+51%缺口30%、GOES 單點、擴產 2027-28。9,070 中文字、6 來源、2 圖解，品質閘 PASS。待自動評分。",
+      "pass": 1,
+      "user_feedback": "自動評分 89/100：骨幹數字逐一打開 Wood Mackenzie、IEA、APPA、POWER、NREL 原文核對全部吻合，排隊/GOES單點/碎片化機制與缺口算術強；來源僅6條且核心百分比依賴單一模型、55%老化比例歸屬不精確，未達滿分（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-14T21:08:21Z",
@@ -1843,9 +1845,20 @@
       "lifespan_hours_after": 2307,
       "reports_total_after": 79,
       "note": "每日新報告：9,070 中文字、6 來源、附圖解 2 幅，品質閘 PASS。成功交付扣 1 小時剩餘壽命；待自動評分。"
+    },
+    {
+      "utc": "2026-12-14T23:19:42Z",
+      "cmd": "score",
+      "report": "2026-12-15",
+      "topic": "transformer-supply-bottleneck-lead-time",
+      "verdict": "pass",
+      "score": 89,
+      "level_after": 66,
+      "lifespan_hours_after": 2355,
+      "note": "自動評分 89/100 合格（來源21/機制23/敏感度13/影響14/誠實9/格式9；抽查6組數字全中；來源6條<8不能滿分；2026-12-11 Evan 授權條件）→ 等級 +1、壽命 +48 小時；reports_total 不重複計。"
     }
   ],
-  "reports_pending": 1,
+  "reports_pending": 0,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

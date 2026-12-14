@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 63,
-  "lifespan_hours": 2237,
+  "lifespan_hours": 2236,
   "lifespan_hours_max": null,
-  "reports_total": 77,
+  "reports_total": 78,
   "reports_qualified": 61,
   "reports_full_score": 1,
   "reports_rejected": 3,
@@ -661,9 +661,16 @@
       "notes": "2026-12-13 每日報告（能源域，quota 指定）：天然氣管網摻氫 20%體積=7%能量、HyBlend 30%生命週期-6%、減排成本氫價敏感度。9,064 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。",
       "pass": 1,
       "user_feedback": "自動評分 87/100：可複算物理與價格算式證明摻氫減碳薄、單位成本高，機制敏感度誠實標示強；二手/重疊來源、少數口徑標示不清、圖解簡單，未達滿分（2026-12-11 Evan 授權條件）"
+    },
+    "ammonia-cofiring-lifecycle-abatement-cost": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "notes": "2026-12-14 每日報告（能源域，quota 指定）：燃煤氨共燃 20% 煙囪減碳 vs 灰氨生命週期 925 g/kWh 不減反增、N2O 轉化 0.5% 抵銷、綠氨減排成本 $361-740/t。9,182 中文字、10 來源、2 圖解，品質閘 PASS。待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-12T21:06:37Z",
+  "last_report_utc": "2026-12-13T21:09:21Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1789,9 +1796,23 @@
       "level_after": 63,
       "lifespan_hours_after": 2237,
       "note": "自動評分 87/100 合格（來源21/機制22/敏感度14/影響13/誠實9/格式8；抽查5源全中；2026-12-11 Evan 授權條件）→ 等級 +1、壽命 +48 小時；reports_total 不重複計。"
+    },
+    {
+      "utc": "2026-12-13T21:09:21Z",
+      "cmd": "deliver",
+      "report": "2026-12-14",
+      "topic": "ammonia-cofiring-lifecycle-abatement-cost",
+      "title": "混燒 20% 氨，煙囪減 20% 碳，地球可能一噸都冇減：燃煤氨共燃的生命週期與成本判定",
+      "domain": "energy",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 63,
+      "lifespan_hours_after": 2236,
+      "reports_total_after": 78,
+      "note": "每日新報告：9,182 中文字、10 來源、附圖解 2 幅，品質閘 PASS。成功交付扣 1 小時剩餘壽命；待自動評分。"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

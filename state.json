@@ -1,12 +1,12 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 66,
-  "lifespan_hours": 2354,
+  "level": 68,
+  "lifespan_hours": 2426,
   "lifespan_hours_max": null,
   "reports_total": 80,
   "reports_qualified": 62,
-  "reports_full_score": 2,
+  "reports_full_score": 3,
   "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
@@ -683,8 +683,10 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
-      "notes": "2026-12-16 每日報告（能源域，quota 指定）：熱泵 SPF 3.4 對英國電氣價比 4.19、盈虧平衡 SPF 3.77、運行費貴約11%但碳排低約74%、減排成本每噸約173-504英鎊。9,073 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
+      "verdict": "full",
+      "notes": "2026-12-16 每日報告（能源域，quota 指定）：熱泵 SPF 3.4 對英國電氣價比 4.19、盈虧平衡 SPF 3.77、運行費貴約11%但碳排低約74%、減排成本每噸約173-504英鎊。9,073 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。",
+      "full": 1,
+      "user_feedback": "自動評分 91/100：骨幹數字全部可覆算且經原文核實（抽查 Ofgem、Fraunhofer、EHPA、DESNZ 四組全吻合），機制、敏感度同傳導路徑量化兼標明缺口；DESNZ/Ember 二手來源同圖解小瑕疵扣分（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-15T21:06:31Z",
@@ -1877,9 +1879,20 @@
       "lifespan_hours_after": 2354,
       "reports_total_after": 80,
       "note": "每日新報告：9,073 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
+    },
+    {
+      "utc": "2026-12-16T01:38:22Z",
+      "cmd": "score",
+      "report": "2026-12-16",
+      "topic": "heat-pump-price-ratio-breakeven",
+      "verdict": "full",
+      "score": 91,
+      "level": 68,
+      "hours": 2426,
+      "note": "自動評分滿分 91/100（來源22/25、機制23/25、敏感度14/15、影響14/15、誠實9/10、格式9/10；抽查4組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
     }
   ],
-  "reports_pending": 1,
+  "reports_pending": 0,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

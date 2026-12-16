@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-family="sans-serif" font-weight="bold">Same SPF 3.4 heat pump: heat cost vs electricity-to-gas price ratio</text>
+<text x="450" y="52" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#555">Gas price held at 6.29p/kWh for illustration; gas heat (90% boiler) = 6.99p/kWh</text>
+<line x1="90" y1="420.0" x2="850" y2="420.0" stroke="#ddd"/><text x="82" y="424.0" text-anchor="end" font-size="12" font-family="sans-serif">0p</text>
+<line x1="90" y1="340.0" x2="850" y2="340.0" stroke="#ddd"/><text x="82" y="344.0" text-anchor="end" font-size="12" font-family="sans-serif">2p</text>
+<line x1="90" y1="260.0" x2="850" y2="260.0" stroke="#ddd"/><text x="82" y="264.0" text-anchor="end" font-size="12" font-family="sans-serif">4p</text>
+<line x1="90" y1="180.0" x2="850" y2="180.0" stroke="#ddd"/><text x="82" y="184.0" text-anchor="end" font-size="12" font-family="sans-serif">6p</text>
+<line x1="90" y1="100.0" x2="850" y2="100.0" stroke="#ddd"/><text x="82" y="104.0" text-anchor="end" font-size="12" font-family="sans-serif">8p</text>
+<text x="90.0" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">0</text>
+<text x="255.21739130434784" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">1</text>
+<text x="420.4347826086957" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">2</text>
+<text x="585.6521739130435" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">3</text>
+<text x="750.8695652173914" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">4</text>
+<text x="470.0" y="465" text-anchor="middle" font-size="13" font-family="sans-serif">Electricity-to-gas price ratio</text>
+<line x1="90" y1="140.39999999999998" x2="850" y2="140.39999999999998" stroke="#b3543f" stroke-dasharray="6 4"/><text x="846" y="132.39999999999998" text-anchor="end" font-size="13" font-family="sans-serif" fill="#b3543f">gas heat 6.99p</text>
+<polyline points="222.2,360.8 817.0,94.4" fill="none" stroke="#2e6f8e" stroke-width="3"/>
+<circle cx="321.304347826087" cy="316.4" r="5" fill="#2e6f8e"/><text x="321.304347826087" y="304.4" text-anchor="middle" font-size="11.5" font-family="sans-serif">NL 1.4</text><text x="321.304347826087" y="336.4" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">2.59p</text>
+<circle cx="417.1304347826087" cy="273.48" r="5" fill="#2e6f8e"/><text x="417.1304347826087" y="261.48" text-anchor="middle" font-size="11.5" font-family="sans-serif">policy to gas 1.98</text><text x="417.1304347826087" y="293.48" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">3.66p</text>
+<circle cx="420.4347826086957" cy="272.0" r="5" fill="#2e6f8e"/><text x="420.4347826086957" y="260.0" text-anchor="middle" font-size="11.5" font-family="sans-serif">EHPA 2.0</text><text x="420.4347826086957" y="292.0" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">3.70p</text>
+<circle cx="504.695652173913" cy="234.26000000000002" r="5" fill="#2e6f8e"/><text x="504.695652173913" y="222.26000000000002" text-anchor="middle" font-size="11.5" font-family="sans-serif">levies off 2.51</text><text x="504.695652173913" y="254.26000000000002" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">4.64p</text>
+<circle cx="560.8695652173914" cy="209.1" r="5" fill="#2e6f8e"/><text x="560.8695652173914" y="197.1" text-anchor="middle" font-size="11.5" font-family="sans-serif">EU avg 2.85</text><text x="560.8695652173914" y="229.1" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">5.27p</text>
+<circle cx="569.1304347826087" cy="205.39999999999998" r="5" fill="#2e6f8e"/><text x="569.1304347826087" y="193.39999999999998" text-anchor="middle" font-size="11.5" font-family="sans-serif">Nesta 2.9</text><text x="569.1304347826087" y="225.39999999999998" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">5.37p</text>
+<circle cx="712.8695652173914" cy="141.01999999999998" r="5" fill="#2e6f8e"/><text x="712.8695652173914" y="129.01999999999998" text-anchor="middle" font-size="11.5" font-family="sans-serif">break-even 3.77</text><text x="712.8695652173914" y="161.01999999999998" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">6.97p</text>
+<circle cx="782.2608695652175" cy="109.93999999999994" r="5" fill="#2e6f8e"/><text x="782.2608695652175" y="97.93999999999994" text-anchor="middle" font-size="11.5" font-family="sans-serif">UK 4.19</text><text x="782.2608695652175" y="129.93999999999994" text-anchor="middle" font-size="11.5" font-family="sans-serif" fill="#555">7.75p</text>
+<text x="450" y="505" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#555">Ratios: Ember 2025 (NL/EU/policy scenarios), EHPA benchmark, Nesta whole-life threshold, Ofgem Q4 2025 (UK).</text></svg>

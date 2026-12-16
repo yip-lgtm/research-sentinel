@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 66,
-  "lifespan_hours": 2355,
+  "lifespan_hours": 2354,
   "lifespan_hours_max": null,
-  "reports_total": 79,
+  "reports_total": 80,
   "reports_qualified": 62,
   "reports_full_score": 2,
   "reports_rejected": 3,
@@ -678,9 +678,16 @@
       "notes": "2026-12-15 每日報告（能源域，quota 指定）：變壓器交貨期 128 週、需求+116%供應+51%缺口30%、GOES 單點、擴產 2027-28。9,070 中文字、6 來源、2 圖解，品質閘 PASS。待自動評分。",
       "pass": 1,
       "user_feedback": "自動評分 89/100：骨幹數字逐一打開 Wood Mackenzie、IEA、APPA、POWER、NREL 原文核對全部吻合，排隊/GOES單點/碎片化機制與缺口算術強；來源僅6條且核心百分比依賴單一模型、55%老化比例歸屬不精確，未達滿分（2026-12-11 Evan 授權條件）"
+    },
+    "heat-pump-price-ratio-breakeven": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "notes": "2026-12-16 每日報告（能源域，quota 指定）：熱泵 SPF 3.4 對英國電氣價比 4.19、盈虧平衡 SPF 3.77、運行費貴約11%但碳排低約74%、減排成本每噸約173-504英鎊。9,073 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-14T21:08:21Z",
+  "last_report_utc": "2026-12-15T21:06:31Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1856,9 +1863,23 @@
       "level_after": 66,
       "lifespan_hours_after": 2355,
       "note": "自動評分 89/100 合格（來源21/機制23/敏感度13/影響14/誠實9/格式9；抽查6組數字全中；來源6條<8不能滿分；2026-12-11 Evan 授權條件）→ 等級 +1、壽命 +48 小時；reports_total 不重複計。"
+    },
+    {
+      "utc": "2026-12-15T21:06:31Z",
+      "cmd": "deliver",
+      "report": "2026-12-16",
+      "topic": "heat-pump-price-ratio-breakeven",
+      "title": "熱泵效率是燃氣鍋爐三倍，運行費為何仍可更貴：電氣價比 4.19 如何吃掉季節性能係數 3.4",
+      "domain": "energy",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 66,
+      "lifespan_hours_after": 2354,
+      "reports_total_after": 80,
+      "note": "每日新報告：9,073 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -2326,8 +2347,8 @@
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
   "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
-  "last_report": "2026-12-10",
-  "last_report_topic": "二十秒把水泥「熔」出來：微波碳等離子體液相熟料，能否同時解決燃料排放與石灰石排放？",
+  "last_report": "2026-12-16",
+  "last_report_topic": "heat-pump-price-ratio-breakeven",
   "updated_hkt": "2026-12-10T05:33:00+08:00",
   "last_rewrite_of": "2026-12-09-16"
 }

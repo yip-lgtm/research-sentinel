@@ -1,12 +1,12 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 68,
-  "lifespan_hours": 2425,
+  "level": 70,
+  "lifespan_hours": 2497,
   "lifespan_hours_max": null,
   "reports_total": 81,
   "reports_qualified": 62,
-  "reports_full_score": 3,
+  "reports_full_score": 4,
   "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
@@ -692,8 +692,10 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
-      "notes": "2026-12-17 每日報告（能源域，quota 指定）：捕集率三個分母——裝置效率92.4%、可用率、覆蓋35-50%連乘、捕集vs避免83.3%、成本短缺放大vs45Q $85。9,059 中文字、11 來源、2 圖解，品質閘 PASS。待自動評分。"
+      "verdict": "full",
+      "notes": "2026-12-17 每日報告（能源域，quota 指定）：捕集率三個分母——裝置效率92.4%、可用率、覆蓋35-50%連乘、捕集vs避免83.3%、成本短缺放大vs45Q $85。9,059 中文字、11 來源、2 圖解，品質閘 PASS。待自動評分。",
+      "full": 1,
+      "user_feedback": "自動評分 90/100：三個分母連乘框架、抽查5組數字原文全吻合、敏感度與傳導路徑強；圖解2軸標籤口徑混淆、熱耗數字缺來源條目、字數貼線（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-16T21:08:16Z",
@@ -1911,9 +1913,20 @@
       "lifespan_hours_after": 2425,
       "reports_total_after": 81,
       "note": "每日新報告：9,059 中文字、11 來源、2 圖解，品質閘 PASS。待自動評分。"
+    },
+    {
+      "utc": "2026-12-17T01:30:07Z",
+      "cmd": "score",
+      "report": "2026-12-17",
+      "topic": "ccs-capture-rate-three-denominators",
+      "verdict": "full",
+      "score": 90,
+      "level": 70,
+      "hours": 2497,
+      "note": "自動評分滿分 90/100（來源22/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式9/10；抽查5組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
     }
   ],
-  "reports_pending": 1,
+  "reports_pending": 0,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

@@ -1,12 +1,12 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 73,
-  "lifespan_hours": 2614,
+  "level": 75,
+  "lifespan_hours": 2686,
   "lifespan_hours_max": null,
   "reports_total": 84,
   "reports_qualified": 63,
-  "reports_full_score": 5,
+  "reports_full_score": 6,
   "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
@@ -719,9 +719,9 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "full",
       "domain": "military-mechanical",
-      "notes": "2026-12-19 軍工機械：EMALS/AAG可靠度與共享架構，9053中文字、11來源，待自動評分"
+      "notes": "2026-12-19 軍工機械：EMALS/AAG可靠度與共享架構，9053中文字、11來源，自動評分滿分91/100"
     }
   },
   "last_report_utc": "2026-12-18T21:07:27.433462+00:00",
@@ -2000,10 +2000,21 @@
       "slug": "emals-aag-reliability-architecture",
       "note": "軍工機械每日報告，9053 CJK, 11 sources, pending auto-rating",
       "utc": "2026-12-18T21:07:27.433462+00:00"
+    },
+    {
+      "utc": "2026-12-18T21:31:19.663425+00:00",
+      "cmd": "score",
+      "report": "2026-12-19",
+      "topic": "emals-aag-reliability-architecture",
+      "verdict": "full",
+      "score": 91,
+      "level": 75,
+      "hours": 2686,
+      "note": "自動評分滿分 91/100（來源23/25、機制23/25、敏感度14/15、影響13/15、誠實9/10、格式9/10；抽查5組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
     }
   ],
-  "reports_pending": 1,
-  "user_feedback": "自動評分 88/100：三段串聯瓶頸與四個分母框架扎實，抽查五組數字原文吻合；扣分主因 Graham 500萬磅/年關鍵數字引用缺位及三條弱引用、圖解標籤裁切（2026-12-11 Evan 授權條件）",
+  "reports_pending": 0,
+  "user_feedback": "自動評分 91/100：官方測試與審計文件為骨幹，抽查5組數字原文吻合，機制/敏感度/誠實度高水準；小疵字數貼線、個別鏡像二手來源、中英一處日期不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {
       "utc": "2026-10-22T19:52:00Z",

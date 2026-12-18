@@ -520,6 +520,15 @@ def collect_reports(index: dict) -> list:
         if "pass" not in g and "gate_pass" in g:
             g = dict(g)
             g["pass"] = bool(g["gate_pass"])
+        if "pass" not in g:
+            # index.json 未收錄嘅新報告：即場跑品質閘，唔好誤標「未評」
+            try:
+                out = subprocess.run(
+                    [sys.executable, str(REPO / "quality_gate.py"), str(path), "--json"],
+                    capture_output=True, text=True, timeout=60)
+                g = json.loads(out.stdout)
+            except Exception:
+                g = {}
         cjk = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
         srcs = len(re.findall(r"https?://", text))
         reports.append({

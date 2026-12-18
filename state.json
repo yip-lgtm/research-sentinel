@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 73,
-  "lifespan_hours": 2615,
+  "lifespan_hours": 2614,
   "lifespan_hours_max": null,
-  "reports_total": 83,
+  "reports_total": 84,
   "reports_qualified": 63,
   "reports_full_score": 5,
   "reports_rejected": 3,
@@ -714,9 +714,17 @@
       "verdict": "pass",
       "domain": "military-mechanical",
       "notes": "2026-12-18 軍工機械 extra 加篇：155毫米炮彈產能瓶頸，9005中文字、13來源、品質閘PASS，自動評分合格88/100"
+    },
+    "emals-aag-reliability-architecture": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-19 軍工機械：EMALS/AAG可靠度與共享架構，9053中文字、11來源，待自動評分"
     }
   },
-  "last_report_utc": "2026-12-18T10:16:46.742252+00:00",
+  "last_report_utc": "2026-12-18T21:07:27.433462+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1985,9 +1993,16 @@
       "level": 73,
       "hours": 2615,
       "note": "自動評分合格 88/100（來源21/25、機制23/25、敏感度14/15、影響13/15、誠實9/10、格式8/10；抽查5組數字原文吻合，無硬性問題）→ 等級+1、壽命+48h；reports_total 不重複計。"
+    },
+    {
+      "date": "2026-12-19",
+      "action": "deliver",
+      "slug": "emals-aag-reliability-architecture",
+      "note": "軍工機械每日報告，9053 CJK, 11 sources, pending auto-rating",
+      "utc": "2026-12-18T21:07:27.433462+00:00"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 88/100：三段串聯瓶頸與四個分母框架扎實，抽查五組數字原文吻合；扣分主因 Graham 500萬磅/年關鍵數字引用缺位及三條弱引用、圖解標籤裁切（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {
@@ -2123,8 +2138,8 @@
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
   "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
-  "last_report": "2026-12-18-18",
-  "last_report_topic": "155mm-shell-production-bottleneck-tnt",
+  "last_report": "2026-12-19",
+  "last_report_topic": "emals-aag-reliability-architecture",
   "updated_hkt": "2026-12-10T05:33:00+08:00",
   "last_rewrite_of": "2026-12-09-16"
 }

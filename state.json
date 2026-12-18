@@ -1,12 +1,12 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 70,
-  "lifespan_hours": 2496,
+  "level": 72,
+  "lifespan_hours": 2568,
   "lifespan_hours_max": null,
   "reports_total": 82,
   "reports_qualified": 62,
-  "reports_full_score": 4,
+  "reports_full_score": 5,
   "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
@@ -701,9 +701,11 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "full",
       "domain": "energy",
-      "notes": "2026-12-18 每日報告（能源域，quota 指定）：CAISO 2024 棄電 3,423,377 MWh 中本地擁塞 92.1%、全系統過剩 7.9%；ERCOT 棄電率 7.1%（滲透10%）vs CAISO 3.7%（30%）；邊際棄電率 9% vs 平均 4.3%；價值因子 CAISO 30%/$18；電池與 WEIM 對沖。9,114 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
+      "notes": "2026-12-18 每日報告（能源域，quota 指定）：CAISO 2024 棄電 3,423,377 MWh 中本地擁塞 92.1%、全系統過剩 7.9%；ERCOT 棄電率 7.1%（滲透10%）vs CAISO 3.7%（30%）；邊際棄電率 9% vs 平均 4.3%；價值因子 CAISO 30%/$18；電池與 WEIM 對沖。9,114 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。",
+      "full": 1,
+      "user_feedback": "自動評分 92/100：92.1%本地擁塞覆算正確、抽查4組數字原文全吻合、機制量化與敏感度強；邊際率外推時效、部分案例來源較薄、圖2標籤小問題（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-17T21:11:37Z",
@@ -1946,9 +1948,20 @@
       "lifespan_hours_after": 2496,
       "reports_total_after": 82,
       "note": "每日新報告：9,114 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
+    },
+    {
+      "utc": "2026-12-18T01:19:20Z",
+      "cmd": "score",
+      "report": "2026-12-18",
+      "topic": "solar-curtailment-local-congestion-marginal-rate",
+      "verdict": "full",
+      "score": 92,
+      "level": 72,
+      "hours": 2568,
+      "note": "自動評分滿分 92/100（來源23/25、機制24/25、敏感度14/15、影響13/15、誠實9/10、格式9/10；抽查4組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
     }
   ],
-  "reports_pending": 1,
+  "reports_pending": 0,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",

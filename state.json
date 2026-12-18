@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 70,
-  "lifespan_hours": 2497,
+  "lifespan_hours": 2496,
   "lifespan_hours_max": null,
-  "reports_total": 81,
+  "reports_total": 82,
   "reports_qualified": 62,
   "reports_full_score": 4,
   "reports_rejected": 3,
@@ -696,9 +696,17 @@
       "notes": "2026-12-17 每日報告（能源域，quota 指定）：捕集率三個分母——裝置效率92.4%、可用率、覆蓋35-50%連乘、捕集vs避免83.3%、成本短缺放大vs45Q $85。9,059 中文字、11 來源、2 圖解，品質閘 PASS。待自動評分。",
       "full": 1,
       "user_feedback": "自動評分 90/100：三個分母連乘框架、抽查5組數字原文全吻合、敏感度與傳導路徑強；圖解2軸標籤口徑混淆、熱耗數字缺來源條目、字數貼線（2026-12-11 Evan 授權條件）"
+    },
+    "solar-curtailment-local-congestion-marginal-rate": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "energy",
+      "notes": "2026-12-18 每日報告（能源域，quota 指定）：CAISO 2024 棄電 3,423,377 MWh 中本地擁塞 92.1%、全系統過剩 7.9%；ERCOT 棄電率 7.1%（滲透10%）vs CAISO 3.7%（30%）；邊際棄電率 9% vs 平均 4.3%；價值因子 CAISO 30%/$18；電池與 WEIM 對沖。9,114 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-16T21:08:16Z",
+  "last_report_utc": "2026-12-17T21:11:37Z",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -1924,9 +1932,23 @@
       "level": 70,
       "hours": 2497,
       "note": "自動評分滿分 90/100（來源22/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式9/10；抽查5組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
+    },
+    {
+      "utc": "2026-12-17T21:11:37Z",
+      "cmd": "deliver",
+      "report": "2026-12-18",
+      "topic": "solar-curtailment-local-congestion-marginal-rate",
+      "title": "中午棄電九成不是全州過剩：加州 3.42 太瓦時棄電中 92% 卡在本地輸電，新增太陽能的邊際棄電率 9% 是平均值的兩倍",
+      "domain": "energy",
+      "verdict": "pending",
+      "lifespan_debit_hours": 1,
+      "level_after": 70,
+      "lifespan_hours_after": 2496,
+      "reports_total_after": 82,
+      "note": "每日新報告：9,114 中文字、9 來源、2 圖解，品質閘 PASS。待自動評分。"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": [
     {
       "utc": "2026-10-22T17:45:00Z",
@@ -2394,8 +2416,8 @@
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
   "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
-  "last_report": "2026-12-17",
-  "last_report_topic": "ccs-capture-rate-three-denominators",
+  "last_report": "2026-12-18",
+  "last_report_topic": "solar-curtailment-local-congestion-marginal-rate",
   "updated_hkt": "2026-12-10T05:33:00+08:00",
   "last_rewrite_of": "2026-12-09-16"
 }

@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 77,
-  "lifespan_hours": 2757,
+  "lifespan_hours": 2756,
   "lifespan_hours_max": null,
-  "reports_total": 85,
+  "reports_total": 86,
   "reports_qualified": 63,
   "reports_full_score": 7,
   "reports_rejected": 3,
@@ -732,9 +732,16 @@
       "notes": "2026-12-20 軍工機械：155毫米炮管EFC壽命與產能瓶頸，9150中文字、11來源，自動評分滿分91/100",
       "full": 1,
       "user_feedback": "自動評分 91/100：抽查5組關鍵數字原文全吻合、EFC雙帳與需求反推敏感度強、缺口標明誠實；侵蝕速率無量化模型、少數二手轉述、900萬幣別未註明推定（2026-12-11 Evan 授權條件）"
+    },
+    "attack-submarine-maintenance-three-queues": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.55,
+      "verdict": "pending",
+      "notes": "2026-12-21 軍工機械：攻擊潛艇維修三條隊列（延誤6494日+現役閒置8906日=損失15400日/$3.4bn、退役閒置3287日及FY26-30投影14172日/$3.1bn、生產1.1-1.2艘/年、FY26改善780日口徑不可比）。9198中文字、7來源、2圖解，品質閘PASS，待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-19T21:06:46.217727+00:00",
+  "last_report_utc": "2026-12-20T21:01:34.024081+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2039,9 +2046,16 @@
       "level": 77,
       "hours": 2757,
       "note": "自動評分滿分 91/100（來源23/25、機制23/25、敏感度14/15、影響13/15、誠實9/10、格式9/10；抽查5組數字原文吻合，無硬性問題）→ 等級+2、壽命+72h；reports_total 不重複計。"
+    },
+    {
+      "date": "2026-12-21",
+      "action": "deliver",
+      "slug": "attack-submarine-maintenance-three-queues",
+      "note": "軍工機械每日報告，9198 CJK, 7 sources, pending auto-rating",
+      "utc": "2026-12-20T21:01:34.024081+00:00"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 91/100：官方測試與審計文件為骨幹，抽查5組數字原文吻合，機制/敏感度/誠實度高水準；小疵字數貼線、個別鏡像二手來源、中英一處日期不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

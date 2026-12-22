@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 78,
-  "lifespan_hours": 2804,
+  "lifespan_hours": 2803,
   "lifespan_hours_max": null,
-  "reports_total": 86,
+  "reports_total": 87,
   "reports_qualified": 64,
   "reports_full_score": 7,
   "reports_rejected": 3,
@@ -740,9 +740,17 @@
       "verdict": "pass",
       "notes": "2026-12-21 軍工機械：攻擊潛艇維修三條隊列（延誤6494日+現役閒置8906日=損失15400日/$3.4bn、退役閒置3287日及FY26-30投影14172日/$3.1bn、生產1.1-1.2艘/年、FY26改善780日口徑不可比）。9198中文字、7來源、2圖解，品質閘PASS，待自動評分。",
       "user_feedback": "自動評分 90/100：來源22/25、機制23/25、敏感度13/15、影響14/15、誠實10/10、格式8/10；抽查5組數字原文吻合，無硬性問題；總分達90但來源7條未達滿分所需8條，故評合格（2026-12-11 Evan 授權條件）"
+    },
+    "pac3-mse-subtier-production-bottleneck": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-22 軍工機械：PAC-3 MSE子層產能瓶頸（620交付2025、目標2000、seeker650-700單廠餘量4.8-12.9%、motor lead30月、1700枚五星期消耗、AAO 3376→13773）。9141中文字、11來源、2圖解，品質閘PASS，待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-20T21:01:34.024081+00:00",
+  "last_report_utc": "2026-12-21T21:09:57.598461+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2065,9 +2073,17 @@
       "level": 78,
       "hours": 2804,
       "note": "自動評分合格 90/100（來源22/25、機制23/25、敏感度13/15、影響14/15、誠實10/10、格式8/10；抽查5組數字原文吻合，無硬性問題；來源7條未達滿分8條門檻）→ 等級+1、壽命+48h；reports_total 不重複計。"
+    },
+    {
+      "utc": "2026-12-21T21:09:57.598461+00:00",
+      "cmd": "deliver",
+      "report": "2026-12-22",
+      "topic": "pac3-mse-subtier-production-bottleneck",
+      "gate_pass": true,
+      "note": "軍工機械每日報告，9141 CJK, 11 sources, pending auto-rating"
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 91/100：官方測試與審計文件為骨幹，抽查5組數字原文吻合，機制/敏感度/誠實度高水準；小疵字數貼線、個別鏡像二手來源、中英一處日期不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

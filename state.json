@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 79,
-  "lifespan_hours": 2851,
+  "lifespan_hours": 2850,
   "lifespan_hours_max": null,
-  "reports_total": 87,
+  "reports_total": 88,
   "reports_qualified": 65,
   "reports_full_score": 7,
   "reports_rejected": 3,
@@ -750,9 +750,17 @@
       "notes": "2026-12-22 軍工機械：PAC-3 MSE子層產能瓶頸（620交付2025、目標2000、seeker650-700單廠餘量4.8-12.9%、motor lead30月、1700枚五星期消耗、AAO 3376→13773）。9141中文字、11來源、2圖解，品質閘PASS，待自動評分。",
       "pass": 1,
       "user_feedback": "自動評分 89/100：來源23/25、機制21/25、敏感度13/15、影響14/15、誠實9/10、格式9/10；抽查6組數字原文吻合，無硬性問題；AAO上界換算誤用增量（16.8/5.2年對應10,397枚增量，全數13,773應為22.2/6.9年）扣分，未達滿分（2026-12-11 Evan 授權條件）"
+    },
+    "f35-f135-depot-throughput-readiness": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-23 軍工機械：F-35可用率44%/FMC25%對2030目標80%/65%、F135模組流動244→105日與61%集中、發動機不可用目標6%對1%、冷卻熱帳$38bn與核心升級2031、48種零件缺口與123台全遲交、重置$13.7bn拆解。待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-21T21:09:57.598461+00:00",
+  "last_report_utc": "2026-12-22T21:06:22.780606+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2094,9 +2102,20 @@
       "level": 79,
       "hours": 2851,
       "note": "自動評分合格 89/100（來源23/25、機制21/25、敏感度13/15、影響14/15、誠實9/10、格式9/10；抽查6組數字原文吻合，無硬性問題；AAO換算口徑錯誤扣分）→ 等級+1、壽命+48h；reports_total 不重複計。"
+    },
+    {
+      "utc": "2026-12-22T21:06:22.780606+00:00",
+      "cmd": "deliver",
+      "report": "2026-12-23",
+      "topic": "f35-f135-depot-throughput-readiness",
+      "gate_pass": true,
+      "note": "每日新報告軍工機械，品質閘PASS，待自動評分",
+      "level_after": 79,
+      "lifespan_hours_after": 2850,
+      "reports_total_after": 88
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 91/100：官方測試與審計文件為骨幹，抽查5組數字原文吻合，機制/敏感度/誠實度高水準；小疵字數貼線、個別鏡像二手來源、中英一處日期不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

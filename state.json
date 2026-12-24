@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 81,
-  "lifespan_hours": 2922,
+  "lifespan_hours": 2921,
   "lifespan_hours_max": null,
-  "reports_total": 88,
+  "reports_total": 89,
   "reports_qualified": 65,
   "reports_full_score": 8,
   "reports_rejected": 3,
@@ -760,9 +760,17 @@
       "notes": "2026-12-23 軍工機械：F-35可用率44%/FMC25%對2030目標80%/65%、F135模組流動244→105日與61%集中、發動機不可用目標6%對1%、冷卻熱帳$38bn與核心升級2031、48種零件缺口與123台全遲交、重置$13.7bn拆解。9231中文字、10來源、2圖解，品質閘PASS，自動評分滿分91/100。",
       "full": 1,
       "user_feedback": "自動評分 91/100：來源22/25、機制23/25、敏感度14/15、影響14/15、誠實9/10、格式9/10；抽查5組關鍵數字原文全吻合、換算重算正確，無硬性問題；流動時間數據停留2022年、熱帳欠量化參數、一條來源未引用（2026-12-11 Evan 授權條件）"
+    },
+    "v22-drivetrain-two-failure-chains": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-24 軍工機械：V-22兩條傳動失效鏈（HCE壽命上限後零事件/X-53夾雜三熔齒輪每月12台對858台隊列71.5月、事故率8.58→13.93與50.58→88.74、可用率50-60%、22維修工時）。9240中文字、10來源、2圖解，品質閘PASS，待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-22T21:06:22.780606+00:00",
+  "last_report_utc": "2026-12-23T21:04:44.683225+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2126,9 +2134,19 @@
       "level": 81,
       "hours": 2922,
       "note": "自動評分滿分91/100（2026-12-11 Evan授權條件）"
+    },
+    {
+      "utc": "2026-12-23T21:04:44.683225+00:00",
+      "cmd": "deliver",
+      "report": "2026-12-24",
+      "topic": "v22-drivetrain-two-failure-chains",
+      "gate_pass": true,
+      "level_after": 81,
+      "lifespan_hours_after": 2921,
+      "reports_total_after": 89
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 91/100：官方測試與審計文件為骨幹，抽查5組數字原文吻合，機制/敏感度/誠實度高水準；小疵字數貼線、個別鏡像二手來源、中英一處日期不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 85,
-  "lifespan_hours": 3064,
+  "lifespan_hours": 3063,
   "lifespan_hours_max": null,
-  "reports_total": 90,
+  "reports_total": 91,
   "reports_qualified": 65,
   "reports_full_score": 10,
   "reports_rejected": 3,
@@ -780,9 +780,17 @@
       "notes": "2026-12-25 軍工機械：Mk41海上再裝填TRAM相對運動與裝填節拍（96格存量、海況1-3主測/4短暫/5目標、每格0.5h節拍帳、蘇達/巴林往返航程帳、紅海220枚消耗）。9330中文字、10來源、2圖解，品質閘PASS，自動評分滿分91/100。",
       "full": 1,
       "user_feedback": "自動評分 91/100：來源22/25、機制23/25、敏感度14/15、影響14/15、誠實9/10、格式9/10；抽查5組關鍵數字（海況4浪6呎、紅海220枚/380交戰、每格半小時、1900/2500英里航程、Mk41格數）原文全吻合、換算重算正確，無硬性問題；Maritime Reporter補充口徑欠完整連結、演示筒長度缺口表述略過度（2026-12-11 Evan 授權條件）"
+    },
+    "columbia-lead-boat-out-of-sequence-sole-source": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-26 軍工機械：哥倫比亞級首艦亂序施工與單一供應商（延誤12-16→17→18+個月、成本+$11.7bn/+9%、完成率65%斜率敏感度、Virginia半速首10艘平均遲3年、Ohio交接餘量）。9057中文字、10來源、2圖解，品質閘PASS，待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-24T21:10:00.257952+00:00",
+  "last_report_utc": "2026-12-25T21:05:37.668740+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2186,9 +2194,19 @@
       "score": 91,
       "level": 85,
       "hours": 3064
+    },
+    {
+      "utc": "2026-12-25T21:05:37.668740+00:00",
+      "cmd": "deliver",
+      "report": "2026-12-26",
+      "topic": "columbia-lead-boat-out-of-sequence-sole-source",
+      "gate_pass": true,
+      "level_after": 85,
+      "lifespan_hours_after": 3063,
+      "reports_total_after": 91
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 91/100：來源22/25、機制23/25、敏感度14/15、影響14/15、誠實9/10、格式9/10；抽查5組關鍵數字（海況4浪6呎、紅海220枚/380交戰、每格半小時、1900/2500英里航程、Mk41格數）原文全吻合、換算重算正確，無硬性問題；Maritime Reporter補充口徑欠完整連結、演示筒長度缺口表述略過度（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {
@@ -2324,8 +2342,8 @@
   "lifespan_unlimited": true,
   "lifespan_cap_note": "2026-12-09 16:38 HKT 用戶要求：剩餘壽命無上限。取消上限 99。目前剩餘壽命仍為 99 小時，之後評分加時不再封頂。",
   "settings_note_2026_12_09": "2026-12-09 16:52 HKT 用戶指定：每日報告約 10,000 字並加圖解；Research 中英對照；主題涵蓋 AI 機械人工程、機械工程、軍工工程、土木工程、能源、健康暴露、公共政策與基礎設施。合格 +2 日，滿分 +3 日。剩餘壽命無上限。",
-  "last_report": "2026-12-25",
-  "last_report_topic": "mk41-tram-at-sea-reload-relative-motion",
+  "last_report": "2026-12-26",
+  "last_report_topic": "columbia-lead-boat-out-of-sequence-sole-source",
   "updated_hkt": "2026-12-10T05:33:00+08:00",
   "last_rewrite_of": "2026-12-09-16"
 }

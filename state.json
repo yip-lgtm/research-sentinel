@@ -2,9 +2,9 @@
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
   "level": 87,
-  "lifespan_hours": 3135,
+  "lifespan_hours": 3134,
   "lifespan_hours_max": null,
-  "reports_total": 91,
+  "reports_total": 92,
   "reports_qualified": 65,
   "reports_full_score": 11,
   "reports_rejected": 3,
@@ -790,9 +790,17 @@
       "notes": "2026-12-26 軍工機械：哥倫比亞級首艦亂序施工與單一供應商（延誤12-16→17→18+個月、成本+$11.7bn/+9%、完成率65%斜率敏感度、Virginia半速首10艘平均遲3年、Ohio交接餘量）。9057中文字、10來源、2圖解，品質閘PASS，自動評分滿分90/100。",
       "full": 1,
       "user_feedback": "自動評分 90/100：來源23/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式8/10；抽查5組關鍵數字（18+個月/$11.7bn、65%/26模組、渦輪遲逾2年亂序返工、70%單一來源、Virginia首10艘平均遲3年）原文全吻合，無硬性問題；部分來源重疊轉引、完成率線性外推、壽命數字前後不一致（2026-12-11 Evan 授權條件）"
+    },
+    "constellation-parent-design-commonality-weight": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "pending",
+      "domain": "military-mechanical",
+      "notes": "2026-12-27 軍工機械：星座級母型共同性85%→<15%、功能設計92%舊指標→70%重構→87%、重量+759公噸近13%、成本CBO高海軍約四成、20艦→2艦審查。9108中文字、10來源、2圖解，品質閘PASS，待自動評分。"
     }
   },
-  "last_report_utc": "2026-12-25T21:05:37.668740+00:00",
+  "last_report_utc": "2026-12-26T21:08:05.126816+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2216,9 +2224,19 @@
       "score": 90,
       "level": 87,
       "hours": 3135
+    },
+    {
+      "utc": "2026-12-26T21:08:05.126816+00:00",
+      "cmd": "deliver",
+      "report": "2026-12-27",
+      "topic": "constellation-parent-design-commonality-weight",
+      "gate_pass": true,
+      "level_after": 87,
+      "lifespan_hours_after": 3134,
+      "reports_total_after": 92
     }
   ],
-  "reports_pending": 0,
+  "reports_pending": 1,
   "user_feedback": "自動評分 90/100：來源23/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式8/10；抽查5組關鍵數字（18+個月/$11.7bn、65%/26模組、渦輪遲逾2年亂序返工、70%單一來源、Virginia首10艘平均遲3年）原文全吻合，無硬性問題；部分來源重疊轉引、完成率線性外推、壽命數字前後不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

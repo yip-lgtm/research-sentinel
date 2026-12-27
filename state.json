@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 87,
-  "lifespan_hours": 3134,
+  "level": 88,
+  "lifespan_hours": 3182,
   "lifespan_hours_max": null,
   "reports_total": 92,
-  "reports_qualified": 65,
+  "reports_qualified": 66,
   "reports_full_score": 11,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -795,9 +795,11 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "domain": "military-mechanical",
-      "notes": "2026-12-27 軍工機械：星座級母型共同性85%→<15%、功能設計92%舊指標→70%重構→87%、重量+759公噸近13%、成本CBO高海軍約四成、20艦→2艦審查。9108中文字、10來源、2圖解，品質閘PASS，待自動評分。"
+      "notes": "2026-12-27 軍工機械：星座級母型共同性85%→<15%、功能設計92%舊指標→70%重構→87%、重量+759公噸近13%、成本CBO高海軍約四成、20艦→2艦審查。9108中文字、10來源、2圖解，品質閘PASS，待自動評分。 自動評分合格87/100。",
+      "pass": 1,
+      "user_feedback": "自動評分 87/100：來源22/25、機制22/25、敏感度12/15、影響13/15、誠實9/10、格式9/10；抽查5組關鍵數字原文全吻合，無硬性問題；共同性數字證據等級弱、部分轉引、敏感度缺參數區間，未達滿分（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-26T21:08:05.126816+00:00",
@@ -2234,9 +2236,19 @@
       "level_after": 87,
       "lifespan_hours_after": 3134,
       "reports_total_after": 92
+    },
+    {
+      "utc": "2026-12-27T02:57:39.126555+00:00",
+      "cmd": "score",
+      "report": "2026-12-27",
+      "topic": "constellation-parent-design-commonality-weight",
+      "verdict": "pass",
+      "score": 87,
+      "level": 88,
+      "hours": 3182
     }
   ],
-  "reports_pending": 1,
+  "reports_pending": 0,
   "user_feedback": "自動評分 90/100：來源23/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式8/10；抽查5組關鍵數字（18+個月/$11.7bn、65%/26模組、渦輪遲逾2年亂序返工、70%單一來源、Virginia首10艘平均遲3年）原文全吻合，無硬性問題；部分來源重疊轉引、完成率線性外推、壽命數字前後不一致（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {

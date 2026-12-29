@@ -1,11 +1,11 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 89,
-  "lifespan_hours": 3228,
+  "level": 90,
+  "lifespan_hours": 3276,
   "lifespan_hours_max": null,
   "reports_total": 94,
-  "reports_qualified": 67,
+  "reports_qualified": 68,
   "reports_full_score": 11,
   "reports_rejected": 3,
   "phase": "exploration",
@@ -815,9 +815,11 @@
       "reports": 1,
       "coverage_before": 0.0,
       "coverage_after": 0.5,
-      "verdict": "pending",
+      "verdict": "pass",
       "domain": "energy",
-      "notes": "2026-12-29 能源（quota恢復首日）：電池自我蠶食三本帳，全球108GW、CAISO收入53→45、ERCOT輔助1.52→0.50、TB4腰斬、PJM ELCC四小時59%、NREL $334/kWh、Lazard LCOS。9231中文字、9來源、2圖解，品質閘PASS，待自動評分。"
+      "notes": "2026-12-29 能源（quota恢復首日）：電池自我蠶食三本帳，全球108GW、CAISO收入53→45、ERCOT輔助1.52→0.50、TB4腰斬、PJM ELCC四小時59%、NREL $334/kWh、Lazard LCOS。9231中文字、9來源、2圖解，品質閘PASS，待自動評分。 自動評分合格87/100。",
+      "pass": 1,
+      "user_feedback": "自動評分 87/100：來源21/25、機制23/25、敏感度13/15、影響13/15、誠實9/10、格式8/10；抽查5組關鍵數字（IEA 108GW/87GW、CAISO 25700MW與53→45、ERCOT 2.03與輔助1.52→0.50、CAISO TB4 5.9k→2.6k、PJM ELCC 59/68/71/78與NREL $334）原文全吻合，無硬性問題；25700MW為ISO footprint口徑、南部TB4對照組轉述瑕疵、圖解1比例尺問題，未達滿分（2026-12-11 Evan 授權條件）"
     }
   },
   "last_report_utc": "2026-12-28T21:08:07.436393+00:00",
@@ -2294,10 +2296,20 @@
       "level_after": 89,
       "lifespan_hours_after": 3228,
       "reports_total_after": 94
+    },
+    {
+      "utc": "2026-12-29T02:02:47.035401+00:00",
+      "cmd": "score",
+      "report": "2026-12-29",
+      "topic": "battery-storage-self-cannibalization-duration",
+      "verdict": "pass",
+      "score": 87,
+      "level": 90,
+      "hours": 3276
     }
   ],
-  "reports_pending": 1,
-  "user_feedback": "自動評分 90/100：來源23/25、機制23/25、敏感度13/15、影響14/15、誠實9/10、格式8/10；抽查5組關鍵數字（18+個月/$11.7bn、65%/26模組、渦輪遲逾2年亂序返工、70%單一來源、Virginia首10艘平均遲3年）原文全吻合，無硬性問題；部分來源重疊轉引、完成率線性外推、壽命數字前後不一致（2026-12-11 Evan 授權條件）",
+  "reports_pending": 0,
+  "user_feedback": "自動評分 87/100：來源21/25、機制23/25、敏感度13/15、影響13/15、誠實9/10、格式8/10；抽查5組關鍵數字（IEA 108GW/87GW、CAISO 25700MW與53→45、ERCOT 2.03與輔助1.52→0.50、CAISO TB4 5.9k→2.6k、PJM ELCC 59/68/71/78與NREL $334）原文全吻合，無硬性問題；25700MW為ISO footprint口徑、南部TB4對照組轉述瑕疵、圖解1比例尺問題，未達滿分（2026-12-11 Evan 授權條件）",
   "cross_topic_lessons": [
     {
       "utc": "2026-10-22T19:52:00Z",

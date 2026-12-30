@@ -1,12 +1,12 @@
 {
   "agent": "Research Sentinel (研究哨兵 · 雙軌 Research + Investment)",
   "created_utc": "2026-10-22T12:22:31Z",
-  "level": 90,
-  "lifespan_hours": 3276,
+  "level": 92,
+  "lifespan_hours": 3347,
   "lifespan_hours_max": null,
-  "reports_total": 94,
+  "reports_total": 95,
   "reports_qualified": 68,
-  "reports_full_score": 11,
+  "reports_full_score": 12,
   "reports_rejected": 3,
   "phase": "exploration",
   "foundation_deadline_utc": "2026-10-22T14:22:31Z",
@@ -820,9 +820,19 @@
       "notes": "2026-12-29 能源（quota恢復首日）：電池自我蠶食三本帳，全球108GW、CAISO收入53→45、ERCOT輔助1.52→0.50、TB4腰斬、PJM ELCC四小時59%、NREL $334/kWh、Lazard LCOS。9231中文字、9來源、2圖解，品質閘PASS，待自動評分。 自動評分合格87/100。",
       "pass": 1,
       "user_feedback": "自動評分 87/100：來源21/25、機制23/25、敏感度13/15、影響13/15、誠實9/10、格式8/10；抽查5組關鍵數字（IEA 108GW/87GW、CAISO 25700MW與53→45、ERCOT 2.03與輔助1.52→0.50、CAISO TB4 5.9k→2.6k、PJM ELCC 59/68/71/78與NREL $334）原文全吻合，無硬性問題；25700MW為ISO footprint口徑、南部TB4對照組轉述瑕疵、圖解1比例尺問題，未達滿分（2026-12-11 Evan 授權條件）"
+    },
+    "interconnection-queue-option-screening": {
+      "reports": 1,
+      "coverage_before": 0.0,
+      "coverage_after": 0.5,
+      "verdict": "full",
+      "domain": "energy",
+      "notes": "2026-12-30 能源（quota）：併網排隊三本帳，存量2061GW/完成率13%/PJM退出成本$599/kW、cluster與Gate2改革、非firm+GET釋放1200-1600GW。10411中文字、9來源、2圖解，品質閘PASS，自動評分滿分90/100。",
+      "full": 1,
+      "user_feedback": "自動評分 90/100：來源23/25、機制23/25、敏感度13/15、影響13/15、誠實9/10、格式9/10；抽查4組關鍵數字（LBNL 2061GW/13%、NESO 738GW、IEA 2500GW與1200-1600GW、PJM $84/$240/$599）原文全吻合，無硬性問題；期權價格未量化、缺項目級案例、圖1比例尺混排扣分（2026-12-11 Evan 授權條件）"
     }
   },
-  "last_report_utc": "2026-12-28T21:08:07.436393+00:00",
+  "last_report_utc": "2026-12-29T21:08:02.726905+00:00",
   "history": [
     {
       "report": "2026-10-22-14",
@@ -2306,6 +2316,23 @@
       "score": 87,
       "level": 90,
       "hours": 3276
+    },
+    {
+      "utc": "2026-12-29T21:08:02.726905+00:00",
+      "cmd": "deliver",
+      "topic": "interconnection-queue-option-screening",
+      "report": "2026-12-30",
+      "gate_pass": true,
+      "note": "10411中文字、9來源、2圖解，品質閘PASS"
+    },
+    {
+      "utc": "2026-12-30T02:59:32.116091+00:00",
+      "cmd": "score",
+      "topic": "interconnection-queue-option-screening",
+      "verdict": "full",
+      "score": 90,
+      "level": 92,
+      "hours": 3347
     }
   ],
   "reports_pending": 0,
